@@ -23,10 +23,10 @@
 | T005 | Planning | Finalize application requirements | High | TO DO |
 | T006 | Planning | Create low-fidelity wireframes | High | COMPLETED |
 | T007 | Planning | Plan application navigation and interactions | High | IN PROGRESS |
-| T008 | Database | Design User schema | High | BACKLOG |
-| T009 | Database | Design Project schema | High | BACKLOG |
-| T010 | Database | Design Task schema | High | BACKLOG |
-| T011 | Database | Define database relationships | High | BACKLOG |
+| T008 | Database | Design User schema | High | COMPLETED |
+| T009 | Database | Design Project schema | High | COMPLETED |
+| T010 | Database | Design Task schema | High | COMPLETED |
+| T011 | Database | Define database relationships | High | COMPLETED |
 
 Additional tasks will be added when new work is identified.
 
@@ -36,8 +36,8 @@ Additional tasks will be added when new work is identified.
 |---|---|---|
 | M01 | Project Setup | COMPLETED |
 | M02 | Planning and Wireframes | IN PROGRESS |
-| M03 | Database Design | NOT STARTED |
-| M04 | Backend Development | NOT STARTED |
+| M03 | Database Design | COMPLETED |
+| M04 | Backend Development | IN PROGRESS |
 | M05 | Frontend Development | NOT STARTED |
 | M06 | Integration | NOT STARTED |
 | M07 | Testing | NOT STARTED |
@@ -55,6 +55,8 @@ Additional tasks will be added when new work is identified.
 | Date | Task ID | Update |
 |---|---|---|
 | 2026-12-03 | T001–T003 | Initial repository and project configuration completed |
+| 2026-12-03 | T008–T010 | User, Project, and Task schema designs completed |
+| 2026-12-03 | — | Added database schema documentation and ERD to the project |
 
 
 ## 6. Major Milestone Activity Log
@@ -63,4 +65,5 @@ Additional tasks will be added when new work is identified.
 |---|---|---|---|
 | 2026-12-02 | Project Setup | Repository, folder structure and initial documentation | Completed |
 | 2026-12-03 | Low-Fidelity Design | Planned seven application screens | Completed |
+| 2026-12-03 | Database Design | Designed User, Project, and Task schemas; documented relationships and created ERD | Completed |
 

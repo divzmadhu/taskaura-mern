@@ -1,3 +1,38 @@
+## 1. Project Overview
+
+TaskAura is a full-stack project and task management platform developed as part of the Module 18 MERN Full-Stack Portfolio project.
+
+The application allows authenticated users to create and manage projects, organize tasks, update task statuses, and manage their work through a centralized interface.
+
+Built using the MERN stack, TaskAura focuses on secure authentication, ownership-based authorization, and modular application architecture.
+
+## 2. Core Features
+
+Describe what users will be able to do in TaskAura.
+
+Include:
+- User Authentication
+- Project Management
+- Task Management
+- Task Status Values (To Do, In Progress, Done)
+
+## 3. Technology Stack
+
+| Category | Technology | Purpose |
+|---|---|---|
+| Frontend | React | Building the user interface |
+| Build Tool | Vite | Frontend development |
+| Styling | CSS | Application styling |
+| Backend | Node.js | Server-side runtime |
+| Backend Framework | Express.js | RESTful API development |
+| Database | MongoDB | Data storage |
+| ODM | Mongoose | Database modeling |
+| Authentication | JWT | User authentication |
+| Password Security | bcrypt | Password hashing |
+| API Testing | Postman | API testing |
+| Version Control | Git and GitHub | Source code management |
+| Deployment | Render | Application hosting |
+
 ## 4. Project Planning and Management
 
 TaskAura's development activities are organized and monitored using a Markdown-based project tracker maintained within the GitHub repository.
@@ -57,4 +92,4 @@ backend/
 | `index.js` | Configures and starts the Express server |
 | `package.json` | Defines project dependencies and scripts |
 
-*Note: This structure represents the planned backend organization and will be updated as implementation progresses.*
+*Note: The backend structure will evolve as development progresses.*

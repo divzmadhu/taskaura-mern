@@ -9,7 +9,7 @@
 
 ```plaintext
 ┌──────────────────────────────────────────────────────────┐
-│ TaskAura                                  Profile | Logout│
+│ TaskAura                                 Profile | Logout│
 ├───────────────┬──────────────────────────────────────────┤
 │               │                                          │
 │  Dashboard    │  My Profile                              │

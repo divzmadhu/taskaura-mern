@@ -9,29 +9,29 @@
 
 ```plaintext
 ┌──────────────────────────────────────────────────────────┐
-│ TaskAura                                  Profile | Logout│
+│ TaskAura                                 Profile | Logout│
 ├───────────────┬──────────────────────────────────────────┤
 │               │                                          │
-│  Dashboard    │  My Projects > Project A                  │
+│  Dashboard    │  My Projects > Project A                 │
 │               │                                          │
-│  My Projects  │  Project A                                │
-│               │  Description of Project A                 │
+│  My Projects  │  Project A                               │
+│               │  Description of Project A                │
 │  My Tasks     │                                          │
-│               │  [Edit Project]  [Delete Project]         │
+│               │  [Edit Project]  [Delete Project]        │
 │  Settings     │                                          │
-│               │  Project Progress                         │
+│               │  Project Progress                        │
 │               │  ┌────────────────────────────────────┐  │
 │               │  │ Total Tasks: 8                     │  │
 │               │  │ Completed: 5                       │  │
-│               │  │ Pending: 3                          │  │
+│               │  │ Pending: 3                         │  │
 │               │  └────────────────────────────────────┘  │
 │               │                                          │
-│               │  Project Tasks                            │
-│               │  [ + Add Task ]                           │
+│               │  Project Tasks                           │
+│               │  [ + Add Task ]                          │
 │               │                                          │
 │               │  ┌────────────────────────────────────┐  │
 │               │  │ Task A                             │  │
-│               │  │ Status: In Progress               │  │
+│               │  │ Status: In Progress                │  │
 │               │  │ [View Task]                        │  │
 │               │  └────────────────────────────────────┘  │
 │               │                                          │
@@ -42,20 +42,3 @@
 │               │  └────────────────────────────────────┘  │
 │               │                                          │
 └───────────────┴──────────────────────────────────────────┘
-```
-
-### Main Elements
-
-- Application header and sidebar navigation.
-- Breadcrumb navigation showing the current project.
-- Project name and description.
-- Edit Project button.
-- Delete Project button.
-- Project progress summary:
-  - Total tasks.
-  - Completed tasks.
-  - Pending tasks.
-- Project Tasks section.
-- Add Task button.
-- Task cards displaying task names and statuses.
-- View Task button for accessing individual task information.

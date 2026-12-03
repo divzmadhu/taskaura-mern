@@ -9,45 +9,29 @@
 
 ```plaintext
 ┌──────────────────────────────────────────────────────────┐
-│ TaskAura                                  Profile | Logout│
+│ TaskAura                                 Profile | Logout│
 ├───────────────┬──────────────────────────────────────────┤
 │               │                                          │
-│  Dashboard    │  My Projects                              │
+│  Dashboard    │  My Projects                             │
 │               │                                          │
-│  My Projects  │  [ + Create New Project ]                 │
+│  My Projects  │  [ + Create New Project ]                │
 │               │                                          │
-│  My Tasks     │  Search Projects: [______________]        │
+│  My Tasks     │  Search Projects: [______________]       │
 │               │                                          │
-│  Settings     │  Filter: [All Projects ▼]                 │
+│  Settings     │  Filter: [All Projects v]                │
 │               │                                          │
 │               │  ┌────────────────────────────────────┐  │
 │               │  │ Project A                          │  │
 │               │  │ Description of Project A           │  │
-│               │  │ Tasks: 8 | Completed: 5             │  │
-│               │  │ [View Details]                      │  │
+│               │  │ Tasks: 8 | Completed: 5            │  │
+│               │  │ [View Details]                     │  │
 │               │  └────────────────────────────────────┘  │
 │               │                                          │
 │               │  ┌────────────────────────────────────┐  │
 │               │  │ Project B                          │  │
 │               │  │ Description of Project B           │  │
-│               │  │ Tasks: 6 | Completed: 2             │  │
-│               │  │ [View Details]                      │  │
+│               │  │ Tasks: 6 | Completed: 2            │  │
+│               │  │ [View Details]                     │  │
 │               │  └────────────────────────────────────┘  │
 │               │                                          │
 └───────────────┴──────────────────────────────────────────┘
-```
-
-### Main Elements
-
-- Application header with profile and logout options.
-- Sidebar navigation.
-- Page heading: My Projects.
-- Create New Project button.
-- Search field for finding projects.
-- Project filter.
-- Project cards displaying:
-  - Project name.
-  - Short description.
-  - Total task count.
-  - Completed task count.
-  - View Details button.

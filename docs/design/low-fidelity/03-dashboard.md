@@ -9,10 +9,10 @@
 
 ```text
 ┌──────────────────────────────────────────────────────────┐
-│ TaskAura                           Profile | Logout       │
+│ TaskAura                           Profile | Logout      │
 ├───────────────┬──────────────────────────────────────────┤
 │               │                                          │
-│ Dashboard     │ Welcome back!                             │
+│ Dashboard     │ Welcome back!                            │
 │               │                                          │
 │ My Projects   │ ┌──────────┐ ┌──────────┐ ┌──────────┐   │
 │               │ │ Projects │ │  Tasks   │ │ Completed│   │
@@ -26,12 +26,3 @@
 │               │ └────────────┘ └────────────┘            │
 │               │                                          │
 └───────────────┴──────────────────────────────────────────┘
-```
-
-### Main Elements
-
-- Header with TaskAura branding, profile, and logout.
-- Sidebar navigation.
-- Project, task, and completed-task summary cards.
-- Project listing.
-- New Project action button.

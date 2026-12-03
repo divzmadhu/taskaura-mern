@@ -14,3 +14,47 @@ The application's interface and database structure will be planned using:
 - Database schema and relationship diagrams.
 
 Design artifacts are maintained in the [`docs/design`](docs/design/) directory.
+
+## Backend Project Structure
+
+The backend follows a modular structure to separate database configuration, data models, request handling, and authentication logic.
+
+```text
+backend/
+├── config/
+│   └── db.js
+├── controllers/
+│   ├── authController.js
+│   ├── projectController.js
+│   └── taskController.js
+├── middleware/
+│   └── authMiddleware.js
+├── models/
+│   ├── User.js
+│   ├── Project.js
+│   └── Task.js
+├── routes/
+│   ├── authRoutes.js
+│   ├── projectRoutes.js
+│   └── taskRoutes.js
+├── .env
+├── .env.example
+├── index.js
+└── package.json
+```
+
+**Folder responsibilities:**
+
+| Folder/File | Responsibility |
+|---|---|
+| `config/` | Database connection configuration |
+| `controllers/` | Handles application logic for incoming requests |
+| `middleware/` | Authentication and authorization checks |
+| `models/` | Defines MongoDB document structures using Mongoose |
+| `routes/` | Defines API endpoints |
+| `.env` | Stores local environment variables |
+| `.env.example` | Documents required environment variables |
+| `index.js` | Configures and starts the Express server |
+| `package.json` | Defines project dependencies and scripts |
+
+*Note: This structure represents the planned backend organization and will be updated as implementation progresses.*

@@ -46,8 +46,8 @@ Additional tasks will be added when new work is identified.
 | M01 | Project Setup | COMPLETED |
 | M02 | Planning and Wireframes | IN PROGRESS |
 | M03 | Database Design | COMPLETED |
-| M04 | Backend Development | IN PROGRESS |
-| M05 | Frontend Development | NOT STARTED |
+| M04 | Backend Development | COMPLETED |
+| M05 | Frontend Development | IN PROGRESS |
 | M06 | Integration | NOT STARTED |
 | M07 | Testing | NOT STARTED |
 | M08 | Deployment | NOT STARTED |
@@ -63,26 +63,35 @@ Additional tasks will be added when new work is identified.
 
 | Date | Task ID | Update |
 |---|---|---|
-| 2026-12-03 | T001–T003 | Initial repository and project configuration completed |
-| 2026-12-03 | T008–T010 | User, Project, and Task schema designs completed |
-| 2026-12-03 | — | Added database schema documentation and ERD to the project |
-| 2026-12-04 | T012 | Implemented and committed JWT authentication middleware |
+| 2026-12-03 | T001–T003 | Completed initial repository setup and project configuration |
+| 2026-12-03 | T008–T010 | Completed User, Project, and Task schema designs |
+| 2026-12-03 | — | Added database schema documentation and Entity Relationship Diagram (ERD) |
+| 2026-12-04 | T005 | Documented TaskAura's project requirements and initial scope |
+| 2026-12-04 | T012 | Implemented JWT authentication middleware |
 | 2026-12-04 | T013 | Implemented user registration and login functionality |
 | 2026-12-04 | T014 | Successfully tested registration and login using Student A and Student B |
-| 2026-12-04 | — | Committed authentication controller, routes, and server configuration changes |
-| 2026-12-04 | — | Completed Project CRUD controllers and protected routes; tested all CRUD operations using Postman and verified project ownership and access restrictions with Student A and Student B |
+| 2026-12-04 | — | Integrated authentication controllers, routes, and server configuration |
+| 2026-12-04 | T015–T016 | Implemented Project CRUD controllers and configured protected API routes |
+| 2026-12-04 | T017 | Successfully tested Project CRUD operations using Postman and verified project ownership and access restrictions with Student A and Student B |
 | 2026-12-04 | T018 | Implemented Task CRUD controllers for creating, retrieving, updating, and deleting tasks |
-| 2026-12-04 | T019 | Configured protected Task API routes and connected them to the Express application |
-| 2026-12-04 | T020 | Successfully tested Task CRUD operations using Postman and verified task ownership and access restrictions with Student A and Student B |
+| 2026-12-04 | T019 | Configured protected Task API routes and integrated them into the Express application |
+| 2026-12-04 | T020 | Successfully tested Task CRUD operations using Postman and verified project-based task ownership and access restrictions with Student A and Student B |
+| 2026-12-04 | — | Completed Phase 1: Initial backend development, including authentication, project management, task management, and API testing |
+| 2026-12-04 | T006–T007 | Reviewed and refined the seven low-fidelity wireframes; navigation flow planning remains in progress |
 
 
 ## 6. Major Milestone Activity Log
 
 | Date | Milestone | Key Activities Completed | Outcome |
 |---|---|---|---|
-| 2026-12-02 | Project Setup | Repository, folder structure and initial documentation | Completed |
-| 2026-12-03 | Low-Fidelity Design | Planned seven application screens | Completed |
+| 2026-12-02 | Project Setup | Created repository, established folder structure, and prepared initial project documentation | Completed |
+| 2026-12-03 | Requirements Planning | Defined TaskAura's purpose, initial scope, functional requirements, and technology stack | Completed |
+| 2026-12-03 | Low-Fidelity Design | Planned and documented seven application screens | Completed |
 | 2026-12-03 | Database Design | Designed User, Project, and Task schemas; documented relationships and created ERD | Completed |
 | 2026-12-04 | Authentication | Implemented JWT middleware, user registration, login, and multi-user authentication testing | Completed |
-| 2026-12-04 | Task Management | Implemented Task CRUD controllers, configured protected routes, and tested task operations and ownership restrictions | Completed |
+| 2026-12-04 | Project Management | Implemented Project CRUD controllers and protected routes; tested CRUD operations and ownership restrictions | Completed |
+| 2026-12-04 | Task Management | Implemented Task CRUD controllers, configured protected routes, and tested task operations and project-based ownership restrictions | Completed |
+| 2026-12-04 | Backend Development – Phase 1 | Completed initial backend implementation, including authentication, project management, task management, and API testing | Completed |
+| 2026-12-03 | Low-Fidelity Design | Planned and documented seven application screens | Completed |
+| 2026-12-04 | Low-Fidelity Design Refinement | Reviewed and refined all seven application wireframes for consistency, clarity, and alignment with project requirements | Completed |
 

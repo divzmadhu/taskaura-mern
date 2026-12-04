@@ -2,7 +2,7 @@
 
 TaskAura is a full-stack project and task management platform developed as part of the Module 18 MERN Full-Stack Portfolio project.
 
-The planned application will allow authenticated users to create and manage projects, organize tasks, update task statuses, and manage their work through a centralized interface. Backend authentication has been implemented and tested; project and task management functionality is currently under development.
+The application allows authenticated users to create and manage projects, organize tasks, update task statuses, and manage their work through a centralized interface. Backend authentication, project management, and task management functionality have been implemented and tested. Frontend development is planned next.
 
 Built using the MERN stack, TaskAura focuses on secure authentication, ownership-based authorization, and modular application architecture.
 
@@ -18,12 +18,18 @@ TaskAura is being developed with the following core features:
 - Authentication middleware for protecting routes.
 - Project creation, viewing, updating, and deletion.
 - Ownership-based access control for projects.
+- Task creation, viewing, updating, and deletion.
+- Task status management (To Do, In Progress, Done).
+- Project-based task ownership and access control.
 
 ### Planned
 
-- Task creation, viewing, updating, and deletion.
-- Task status management (To Do, In Progress, Done).
-- Ownership-based access control for tasks.
+
+- Frontend development and integration.
+- User interface implementation.
+- Application deployment.
+
+
 
 ## 3. Backend API Endpoints
 
@@ -44,6 +50,16 @@ The following API endpoints have been implemented and tested.
 | GET | `/api/projects` | Retrieve projects belonging to the logged-in user |
 | PUT | `/api/projects/:id` | Update an owned project |
 | DELETE | `/api/projects/:id` | Delete an owned project |
+
+### Tasks
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/tasks` | Create a task within an owned project |
+| GET | `/api/tasks/:projectId` | Retrieve tasks belonging to an owned project |
+| PUT | `/api/tasks/:id` | Update a task belonging to an owned project |
+| DELETE | `/api/tasks/:id` | Delete a task belonging to an owned project |
+
 
 
 ## 4. Technology Stack

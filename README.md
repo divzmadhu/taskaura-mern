@@ -6,6 +6,22 @@ The application allows authenticated users to create and manage projects, organi
 
 Built using the MERN stack, TaskAura focuses on secure authentication, ownership-based authorization, and modular application architecture.
 
+## Project Status
+
+### Phase 1: Backend Development — Completed
+
+The initial backend implementation is complete. This phase includes:
+
+- User registration and login with password hashing.
+- JWT authentication and protected API routes.
+- Project CRUD operations with ownership protection.
+- Task CRUD operations with project-based ownership protection.
+- API testing using Postman, including multi-user access and ownership verification.
+
+### Phase 2: Frontend Development — Upcoming
+
+The next phase focuses on building the React user interface and integrating it with the completed backend APIs.
+
 ## 2. Core Features
 TaskAura is being developed with the following core features:
 

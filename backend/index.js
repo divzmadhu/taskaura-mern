@@ -9,6 +9,9 @@ import connectDB from './config/db.js';
 // 1.5 Import authentication routes
 import authRoutes from "./routes/authRoutes.js";
 
+// 1.6 Import Project routes
+import projectRoutes from "./routes/projectRoutes.js";
+
 // 1.4 Import CORS to allow frontend-backend communication
 import cors from 'cors';
 
@@ -33,10 +36,8 @@ app.use(cors());
 // 2.5 Mount authentication routes
 app.use("/api/auth", authRoutes);
 
-
-
-
-
+// 2.6 Mount protected Project routes
+app.use("/api/projects", projectRoutes);
 
 
 // 3. Define the server startup function

@@ -12,10 +12,11 @@ import authRoutes from "./routes/authRoutes.js";
 // 1.6 Import Project routes
 import projectRoutes from "./routes/projectRoutes.js";
 
+// 1.7 Import Task routes
+import taskRoutes from "./routes/taskRoutes.js";
+
 // 1.4 Import CORS to allow frontend-backend communication
 import cors from 'cors';
-
-
 
 
 
@@ -39,6 +40,8 @@ app.use("/api/auth", authRoutes);
 // 2.6 Mount protected Project routes
 app.use("/api/projects", projectRoutes);
 
+// 2.7 Mount protected Task routes
+app.use("/api/tasks", taskRoutes);
 
 // 3. Define the server startup function
 const startServer = async () => {

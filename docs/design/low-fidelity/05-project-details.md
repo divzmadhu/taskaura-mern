@@ -18,12 +18,12 @@
 │               │  Description of Project A                │
 │  My Tasks     │                                          │
 │               │  [Edit Project]  [Delete Project]        │
-│  Settings     │                                          │
+│               │                                          │
 │               │  Project Progress                        │
 │               │  ┌────────────────────────────────────┐  │
 │               │  │ Total Tasks: 8                     │  │
 │               │  │ Completed: 5                       │  │
-│               │  │ Pending: 3                         │  │
+│               │  │ Not Completed: 3                   │  │
 │               │  └────────────────────────────────────┘  │
 │               │                                          │
 │               │  Project Tasks                           │
@@ -42,3 +42,11 @@
 │               │  └────────────────────────────────────┘  │
 │               │                                          │
 └───────────────┴──────────────────────────────────────────┘
+```
+
+**Interactions:**
+- Edit Project allows users to update project information.
+- Delete Project allows users to delete their project.
+- Add Task opens the task creation form.
+- Selecting a task allows users to view and manage its details.
+- Task cards display the task title and current status.

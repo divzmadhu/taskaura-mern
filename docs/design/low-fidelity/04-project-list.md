@@ -16,9 +16,9 @@
 │               │                                          │
 │  My Projects  │  [ + Create New Project ]                │
 │               │                                          │
-│  My Tasks     │  Search Projects: [______________]       │
-│               │                                          │
-│  Settings     │  Filter: [All Projects v]                │
+│  My Tasks     │                                          │
+│               │    Search Projects*: [_____]             │
+│               │    Filter*: [All Projects v]             │
 │               │                                          │
 │               │  ┌────────────────────────────────────┐  │
 │               │  │ Project A                          │  │
@@ -35,3 +35,13 @@
 │               │  └────────────────────────────────────┘  │
 │               │                                          │
 └───────────────┴──────────────────────────────────────────┘
+```
+
+**Interactions:**
+- Selecting View Details opens the Project Details screen.
+- Users can create new projects using the Create New Project button.
+- Project cards display information belonging to the logged-in user.
+
+### Future Enhancements
+- *Add a search feature to find projects by name.
+- *Add filtering options to organize projects based on selected criteria.

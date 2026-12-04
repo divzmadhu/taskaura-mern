@@ -3,7 +3,7 @@
 ## Screen: User Profile
 
 **Fidelity:** Low-fidelity  
-**Purpose:** Allow users to view and update their basic account information.
+**Purpose:** Allow users to view their basic account information.
 
 ### Wireframe
 
@@ -18,21 +18,13 @@
 │               │                                          │
 │  My Tasks     │  ┌────────────────────────────────────┐  │
 │               │  │                                    │  │
-│  Settings     │  │       User Profile                 │  │
+│               │  │       User Profile                 │  │
 │               │  │                                    │  │
-│               │  │  Name:                             │  │
-│               │  │  [________________________]        │  │
+│               │  │  Name: John Smith                  │  │
 │               │  │                                    │  │
-│               │  │  Email:                            │  │
-│               │  │  [________________________]        │  │
-│               │  │                                    │  │
-│               │  │  [Save Changes]                    │  │
+│               │  │  Email: john@example.com           │  │
 │               │  │                                    │  │
 │               │  └────────────────────────────────────┘  │
-│               │                                          │
-│               │  Account Actions                         │
-│               │                                          │
-│               │  [Logout]                                │
 │               │                                          │
 └───────────────┴──────────────────────────────────────────┘
 ```
@@ -41,9 +33,10 @@
 
 - Application header and sidebar navigation.
 - Page heading: My Profile.
-- Account information section.
-- Name field.
-- Email field.
-- Save Changes button.
-- Account Actions section.
-- Logout button.
+- Account Information section.
+- User's name (displayed dynamically).
+- User's email address (displayed dynamically).
+
+### Future Enhancements
+
+- Allow users to update their name and email address.

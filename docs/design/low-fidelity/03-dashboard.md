@@ -18,7 +18,7 @@
 │               │ │ Projects │ │  Tasks   │ │ Completed│   │
 │ My Tasks      │ │    5     │ │    18    │ │    10    │   │
 │               │ └──────────┘ └──────────┘ └──────────┘   │
-│ Settings      │                                          │
+│               │                                          │
 │               │ My Projects             [+ New Project]  │
 │               │ ┌────────────┐ ┌────────────┐            │
 │               │ │ Project A  │ │ Project B  │            │
@@ -26,3 +26,7 @@
 │               │ └────────────┘ └────────────┘            │
 │               │                                          │
 └───────────────┴──────────────────────────────────────────┘
+```
+
+**Interaction:** Selecting a project card navigates to the Project Details screen.
+**Note:** Dashboard summary cards display dynamically calculated counts based on the logged-in user's projects and tasks.

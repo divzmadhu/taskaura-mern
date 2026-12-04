@@ -6,8 +6,12 @@ import express from 'express';
 // 1.3 Import MongoDB connection function
 import connectDB from './config/db.js';
 
+// 1.5 Import authentication routes
+import authRoutes from "./routes/authRoutes.js";
+
 // 1.4 Import CORS to allow frontend-backend communication
 import cors from 'cors';
+
 
 
 
@@ -25,6 +29,13 @@ app.use(express.json());
 
 // 2.4 Enable CORS
 app.use(cors());
+
+// 2.5 Mount authentication routes
+app.use("/api/auth", authRoutes);
+
+
+
+
 
 
 

@@ -25,27 +25,18 @@ const registerUser = async (req, res) => {
             password
         });
 
-        // 3.4 Generate a JWT for the registered user
-        const token = jwt.sign(
-            { id: user._id },
-            process.env.JWT_SECRET,
-            { expiresIn: "2h" }
-        );
-
-        // 3.5 Send the response to the client
+        // 3.4 Send the response to the client
         res.status(201).json({
             message: "User registered successfully.",
-            token,
             user: {
                 id: user._id,
                 username: user.username,
                 email: user.email
             }
         });
-
     } catch (error) {
 
-        // 3.6 Handle duplicate username or email
+        // 3.5 Handle duplicate username or email
         if (error.code === 11000) {
             return res.status(409).json({
                 message: "Username or email already exists."

@@ -16,24 +16,35 @@ TaskAura is being developed with the following core features:
 - Password hashing using bcrypt.
 - JWT-based authentication.
 - Authentication middleware for protecting routes.
+- Project creation, viewing, updating, and deletion.
+- Ownership-based access control for projects.
 
 ### Planned
 
-- Project creation, viewing, updating, and deletion.
 - Task creation, viewing, updating, and deletion.
 - Task status management (To Do, In Progress, Done).
-- Ownership-based access to projects and tasks.
+- Ownership-based access control for tasks.
 
 ## 3. Backend API Endpoints
 
-The following authentication endpoints have been implemented and tested.
+The following API endpoints have been implemented and tested.
+
+### Authentication
 
 | Method | Endpoint | Description |
 |---|---|---|
 | POST | `/api/auth/register` | Register a new user |
 | POST | `/api/auth/login` | Authenticate a user and receive a JWT |
 
-Project and task endpoints will be documented as they are implemented.
+### Projects
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/projects` | Create a new project |
+| GET | `/api/projects` | Retrieve projects belonging to the logged-in user |
+| PUT | `/api/projects/:id` | Update an owned project |
+| DELETE | `/api/projects/:id` | Delete an owned project |
+
 
 ## 4. Technology Stack
 

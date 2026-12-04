@@ -30,9 +30,12 @@
 | T012 | Authentication | Implement JWT authentication middleware | High | COMPLETED |
 | T013 | Authentication | Implement user registration and login | High | COMPLETED |
 | T014 | Authentication | Test registration and login with multiple users | High | COMPLETED |
-| T015 | Implement Project CRUD controllers | COMPLETED |
-| T016 | Configure protected Project API routes | COMPLETED |
-| T017 | Test Project CRUD operations and ownership authorization | COMPLETED |
+| T015 | Backend Development | Implement Project CRUD controllers | High | COMPLETED |
+| T016 | Backend Development | Configure protected Project API routes | High | COMPLETED |
+| T017 | Backend Testing | Test Project CRUD operations and ownership authorization | High | COMPLETED |
+| T018 | Backend Development | Implement Task CRUD controllers | High | COMPLETED |
+| T019 | Backend Development | Configure protected Task API routes | High | COMPLETED |
+| T020 | Backend Testing | Test Task CRUD operations and ownership authorization | High | COMPLETED |
 
 Additional tasks will be added when new work is identified.
 
@@ -68,6 +71,9 @@ Additional tasks will be added when new work is identified.
 | 2026-12-04 | T014 | Successfully tested registration and login using Student A and Student B |
 | 2026-12-04 | — | Committed authentication controller, routes, and server configuration changes |
 | 2026-12-04 | — | Completed Project CRUD controllers and protected routes; tested all CRUD operations using Postman and verified project ownership and access restrictions with Student A and Student B |
+| 2026-12-04 | T018 | Implemented Task CRUD controllers for creating, retrieving, updating, and deleting tasks |
+| 2026-12-04 | T019 | Configured protected Task API routes and connected them to the Express application |
+| 2026-12-04 | T020 | Successfully tested Task CRUD operations using Postman and verified task ownership and access restrictions with Student A and Student B |
 
 
 ## 6. Major Milestone Activity Log
@@ -78,4 +84,5 @@ Additional tasks will be added when new work is identified.
 | 2026-12-03 | Low-Fidelity Design | Planned seven application screens | Completed |
 | 2026-12-03 | Database Design | Designed User, Project, and Task schemas; documented relationships and created ERD | Completed |
 | 2026-12-04 | Authentication | Implemented JWT middleware, user registration, login, and multi-user authentication testing | Completed |
+| 2026-12-04 | Task Management | Implemented Task CRUD controllers, configured protected routes, and tested task operations and ownership restrictions | Completed |
 

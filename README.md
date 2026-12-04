@@ -2,21 +2,40 @@
 
 TaskAura is a full-stack project and task management platform developed as part of the Module 18 MERN Full-Stack Portfolio project.
 
-The application allows authenticated users to create and manage projects, organize tasks, update task statuses, and manage their work through a centralized interface.
+The planned application will allow authenticated users to create and manage projects, organize tasks, update task statuses, and manage their work through a centralized interface. Backend authentication has been implemented and tested; project and task management functionality is currently under development.
 
 Built using the MERN stack, TaskAura focuses on secure authentication, ownership-based authorization, and modular application architecture.
 
 ## 2. Core Features
+TaskAura is being developed with the following core features:
 
-Describe what users will be able to do in TaskAura.
+### Implemented
 
-Include:
-- User Authentication
-- Project Management
-- Task Management
-- Task Status Values (To Do, In Progress, Done)
+- User registration.
+- User login.
+- Password hashing using bcrypt.
+- JWT-based authentication.
+- Authentication middleware for protecting routes.
 
-## 3. Technology Stack
+### Planned
+
+- Project creation, viewing, updating, and deletion.
+- Task creation, viewing, updating, and deletion.
+- Task status management (To Do, In Progress, Done).
+- Ownership-based access to projects and tasks.
+
+## 3. Backend API Endpoints
+
+The following authentication endpoints have been implemented and tested.
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/auth/register` | Register a new user |
+| POST | `/api/auth/login` | Authenticate a user and receive a JWT |
+
+Project and task endpoints will be documented as they are implemented.
+
+## 4. Technology Stack
 
 | Category | Technology | Purpose |
 |---|---|---|
@@ -33,7 +52,7 @@ Include:
 | Version Control | Git and GitHub | Source code management |
 | Deployment | Render | Application hosting |
 
-## 4. Project Planning and Management
+## 5. Project Planning and Management
 
 TaskAura's development activities are organized and monitored using a Markdown-based project tracker maintained within the GitHub repository.
 

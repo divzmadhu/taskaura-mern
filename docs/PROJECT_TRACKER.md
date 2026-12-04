@@ -27,6 +27,9 @@
 | T009 | Database | Design Project schema | High | COMPLETED |
 | T010 | Database | Design Task schema | High | COMPLETED |
 | T011 | Database | Define database relationships | High | COMPLETED |
+| T012 | Authentication | Implement JWT authentication middleware | High | COMPLETED |
+| T013 | Authentication | Implement user registration and login | High | COMPLETED |
+| T014 | Authentication | Test registration and login with multiple users | High | COMPLETED |
 
 Additional tasks will be added when new work is identified.
 
@@ -57,6 +60,10 @@ Additional tasks will be added when new work is identified.
 | 2026-12-03 | T001–T003 | Initial repository and project configuration completed |
 | 2026-12-03 | T008–T010 | User, Project, and Task schema designs completed |
 | 2026-12-03 | — | Added database schema documentation and ERD to the project |
+| 2026-12-04 | T012 | Implemented and committed JWT authentication middleware |
+| 2026-12-04 | T013 | Implemented user registration and login functionality |
+| 2026-12-04 | T014 | Successfully tested registration and login using Student A and Student B |
+| 2026-12-04 | — | Committed authentication controller, routes, and server configuration changes |
 
 
 ## 6. Major Milestone Activity Log
@@ -66,4 +73,5 @@ Additional tasks will be added when new work is identified.
 | 2026-12-02 | Project Setup | Repository, folder structure and initial documentation | Completed |
 | 2026-12-03 | Low-Fidelity Design | Planned seven application screens | Completed |
 | 2026-12-03 | Database Design | Designed User, Project, and Task schemas; documented relationships and created ERD | Completed |
+| 2026-12-04 | Authentication | Implemented JWT middleware, user registration, login, and multi-user authentication testing | Completed |
 

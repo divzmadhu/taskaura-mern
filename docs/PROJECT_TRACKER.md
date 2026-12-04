@@ -20,7 +20,7 @@
 | T002 | Setup | Configure project folders and environment examples | High | COMPLETED |
 | T003 | Setup | Connect local repository to GitHub | High | COMPLETED |
 | T004 | Documentation | Prepare initial project documentation | High | COMPLETED |
-| T005 | Planning | Finalize application requirements | High | TO DO |
+| T005 | Planning | Finalize application requirements | High | COMPLETED |
 | T006 | Planning | Create low-fidelity wireframes | High | COMPLETED |
 | T007 | Planning | Plan application navigation and interactions | High | IN PROGRESS |
 | T008 | Database | Design User schema | High | COMPLETED |

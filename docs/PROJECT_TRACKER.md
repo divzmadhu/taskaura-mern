@@ -30,6 +30,9 @@
 | T012 | Authentication | Implement JWT authentication middleware | High | COMPLETED |
 | T013 | Authentication | Implement user registration and login | High | COMPLETED |
 | T014 | Authentication | Test registration and login with multiple users | High | COMPLETED |
+| T015 | Implement Project CRUD controllers | COMPLETED |
+| T016 | Configure protected Project API routes | COMPLETED |
+| T017 | Test Project CRUD operations and ownership authorization | COMPLETED |
 
 Additional tasks will be added when new work is identified.
 
@@ -64,6 +67,7 @@ Additional tasks will be added when new work is identified.
 | 2026-12-04 | T013 | Implemented user registration and login functionality |
 | 2026-12-04 | T014 | Successfully tested registration and login using Student A and Student B |
 | 2026-12-04 | — | Committed authentication controller, routes, and server configuration changes |
+| 2026-12-04 | — | Completed Project CRUD controllers and protected routes; tested all CRUD operations using Postman and verified project ownership and access restrictions with Student A and Student B |
 
 
 ## 6. Major Milestone Activity Log

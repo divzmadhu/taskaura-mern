@@ -16,6 +16,22 @@ function ProjectDetails() {
     // 4.2 Store the project's tasks
     const [tasks, setTasks] = useState([])
 
+    // 4.2.1 Store the new task form data
+    const [taskForm, setTaskForm] = useState({
+        title: '',
+        description: '',
+        status: 'To Do'
+    })
+
+    // 4.2.2 Track task submission status
+    const [creating, setCreating] = useState(false)
+
+    // 4.2.3 Store any task creation error
+    const [createError, setCreateError] = useState('')
+
+    // 4.2.4 Track the task currently being edited
+    const [editingTaskId, setEditingTaskId] = useState(null)
+
     // 4.3 Track the task loading status
     const [loading, setLoading] = useState(true)
 
@@ -41,6 +57,130 @@ function ProjectDetails() {
         }
     }
 
+    // 4.5.5 Handle changes to the task form
+    const handleChange = (event) => {
+        const { name, value } = event.target
+
+        setTaskForm({
+            ...taskForm,
+            [name]: value
+        })
+    }
+
+    // 4.5.6 Create a new task
+    const handleSubmit = async (event) => {
+        event.preventDefault()
+
+        setCreating(true)
+        setCreateError('')
+
+        try {
+            // 4.5.6.1 Send the new task to the backend
+            await API.post('/tasks', {
+                ...taskForm,
+                projectId
+            })
+
+            // 4.5.6.2 Reset the form
+            setTaskForm({
+                title: '',
+                description: '',
+                status: 'To Do'
+            })
+
+            // 4.5.6.3 Refresh the project's tasks
+            await fetchTasks()
+        } catch (error) {
+            setCreateError(
+                error.response?.data?.message || 'Failed to create task.'
+            )
+        } finally {
+            setCreating(false)
+        }
+    }
+    // 4.5.7 Start editing an existing task
+    const handleEdit = (task) => {
+        setEditingTaskId(task._id)
+        setTaskForm({
+            title: task.title,
+            description: task.description || '',
+            status: task.status
+        })
+    }
+
+    // 4.5.7.1 Cancel task editing
+    const handleCancelEdit = () => {
+        setEditingTaskId(null)
+        setTaskForm({
+            title: '',
+            description: '',
+            status: 'To Do'
+        })
+        setCreateError('')
+    }
+
+    // 4.5.8 Update an existing task
+    const handleUpdate = async (event) => {
+        event.preventDefault()
+
+        setCreating(true)
+        setCreateError('')
+
+        try {
+            // 4.5.8.1 Send the updated task to the backend
+            await API.put(`/tasks/${editingTaskId}`, taskForm)
+
+            // 4.5.8.2 Reset the editing state
+            setEditingTaskId(null)
+
+            // 4.5.8.3 Reset the form
+            setTaskForm({
+                title: '',
+                description: '',
+                status: 'To Do'
+            })
+
+            // 4.5.8.4 Refresh the project's tasks
+            await fetchTasks()
+        } catch (error) {
+            setCreateError(
+                error.response?.data?.message || 'Failed to update task.'
+            )
+        } finally {
+            setCreating(false)
+        }
+    }
+
+    // 4.5.9 Delete an existing task
+    const handleDelete = async (taskId) => {
+
+        // 4.5.9.1 Confirm before deleting the task
+        const confirmed = window.confirm(
+            'Are you sure you want to delete this task?'
+        )
+
+        if (!confirmed) {
+            return
+        }
+
+        setCreating(true)
+        setCreateError('')
+
+        try {
+            // 4.5.9.2 Send the delete request to the backend
+            await API.delete(`/tasks/${taskId}`)
+
+            // 4.5.9.3 Refresh the project's tasks
+            await fetchTasks()
+        } catch (error) {
+            setCreateError(
+                error.response?.data?.message || 'Failed to delete task.'
+            )
+        } finally {
+            setCreating(false)
+        }
+    }
+
     // 4.6 Fetch tasks when the Project Details page loads
     useEffect(() => {
         fetchTasks()
@@ -49,6 +189,65 @@ function ProjectDetails() {
     return (
         <div>
             <h1>Project Details</h1>
+
+            {/* 4.10 Display the task creation and editing form */}
+            <h2>{editingTaskId ? 'Edit Task' : 'Create a New Task'}</h2>
+
+            <form onSubmit={editingTaskId ? handleUpdate : handleSubmit}>
+                <div>
+                    <label htmlFor="title">Task Title</label>
+                    <input
+                        type="text"
+                        id="title"
+                        name="title"
+                        value={taskForm.title}
+                        onChange={handleChange}
+                        required
+                    />
+                </div>
+
+                <div>
+                    <label htmlFor="description">Description</label>
+                    <textarea
+                        id="description"
+                        name="description"
+                        value={taskForm.description}
+                        onChange={handleChange}
+                    />
+                </div>
+
+                <div>
+                    <label htmlFor="status">Status</label>
+                    <select
+                        id="status"
+                        name="status"
+                        value={taskForm.status}
+                        onChange={handleChange}
+                    >
+                        <option value="To Do">To Do</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Done">Done</option>
+                    </select>
+                </div>
+
+                <button type="submit" disabled={creating}>
+                    {creating
+                        ? (editingTaskId ? 'Updating...' : 'Creating...')
+                        : (editingTaskId ? 'Update Task' : 'Create Task')}
+                </button>
+
+                {editingTaskId && (
+                    <button
+                        type="button"
+                        onClick={handleCancelEdit}
+                        disabled={creating}
+                    >
+                        Cancel
+                    </button>
+                )}
+            </form>
+
+            {createError && <p>{createError}</p>}
 
             {/* 4.7 Display a loading message */}
             {loading && <p>Loading tasks...</p>}
@@ -69,6 +268,20 @@ function ProjectDetails() {
                                 <h3>{task.title}</h3>
                                 <p>{task.description}</p>
                                 <p>Status: {task.status}</p>
+
+                                {/* 4.9.1 Edit an existing task */}
+                                <button onClick={() => handleEdit(task)}>
+                                    Edit
+                                </button>
+
+                                {/* 4.9.2 Delete an existing task */}
+                                <button
+                                    type="button"
+                                    onClick={() => handleDelete(task._id)}
+                                    disabled={creating}
+                                >
+                                    Delete
+                                </button>
                             </div>
                         ))
                     )}

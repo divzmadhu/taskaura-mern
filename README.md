@@ -1,8 +1,14 @@
+# TaskAura
+
+**Where Intention Meets Action**
+
 ## 1. Project Overview
 
 TaskAura is a full-stack project and task management platform developed as part of the Module 18 MERN Full-Stack Portfolio project.
 
-The application allows authenticated users to create and manage projects, organize tasks, update task statuses, and manage their work through a centralized interface. Backend authentication, project management, and task management functionality have been implemented and tested. Frontend development is planned next.
+The application allows authenticated users to create and manage projects, organize tasks, update task statuses, and manage their work through a centralized interface.
+
+The backend authentication, project management, and task management functionality have been implemented and tested. Frontend development is currently in progress, with the initial authentication flow successfully integrated with the backend.
 
 Built using the MERN stack, TaskAura focuses on secure authentication, ownership-based authorization, and modular application architecture.
 
@@ -18,14 +24,27 @@ The initial backend implementation is complete. This phase includes:
 - Task CRUD operations with project-based ownership protection.
 - API testing using Postman, including multi-user access and ownership verification.
 
-### Phase 2: Frontend Development — Upcoming
+### Phase 2: Frontend Development — In Progress
 
-The next phase focuses on building the React user interface and integrating it with the completed backend APIs.
+The React frontend has been initialized, and the initial authentication foundation has been implemented.
+
+Completed frontend work includes:
+
+- React application setup using Vite.
+- Axios configuration for backend API communication.
+- React Router configuration for client-side navigation.
+- Global authentication state management using React Context API.
+- JWT authorization interceptor configuration.
+- Login form implementation and integration with the backend.
+- Successful login testing and Dashboard redirection.
+
+Registration form implementation, protected frontend routes, and the project and task management interfaces are still in progress.
 
 ## 2. Core Features
-TaskAura is being developed with the following core features:
 
-### Implemented
+TaskAura is being developed with the following core features.
+
+### Backend – Implemented
 
 - User registration.
 - User login.
@@ -38,14 +57,26 @@ TaskAura is being developed with the following core features:
 - Task status management (To Do, In Progress, Done).
 - Project-based task ownership and access control.
 
+### Frontend – Implemented
+
+- React application setup using Vite.
+- Client-side routing using React Router.
+- Reusable Axios API service.
+- Global authentication state using React Context API.
+- JWT token storage and authorization interceptor setup.
+- Login form with controlled inputs.
+- Login loading and error handling.
+- Successful login and Dashboard redirection.
+
 ### Planned
 
-
-- Frontend development and integration.
-- User interface implementation.
+- Registration form and frontend integration.
+- Protected frontend routes.
+- Dashboard and project management interface.
+- Task management interface.
+- Responsive styling and UI refinements.
+- Complete frontend and backend integration testing.
 - Application deployment.
-
-
 
 ## 3. Backend API Endpoints
 
@@ -76,8 +107,6 @@ The following API endpoints have been implemented and tested.
 | PUT | `/api/tasks/:id` | Update a task belonging to an owned project |
 | DELETE | `/api/tasks/:id` | Delete a task belonging to an owned project |
 
-
-
 ## 4. Technology Stack
 
 | Category | Technology | Purpose |
@@ -85,6 +114,9 @@ The following API endpoints have been implemented and tested.
 | Frontend | React | Building the user interface |
 | Build Tool | Vite | Frontend development |
 | Styling | CSS | Application styling |
+| Routing | React Router | Client-side navigation |
+| API Communication | Axios | Frontend-to-backend communication |
+| State Management | React Context API | Global authentication state |
 | Backend | Node.js | Server-side runtime |
 | Backend Framework | Express.js | RESTful API development |
 | Database | MongoDB | Data storage |
@@ -103,7 +135,7 @@ TaskAura's development activities are organized and monitored using a Markdown-b
 
 ### Design Process
 
-The application's interface and database structure will be planned using:
+The application's interface and database structure are planned using:
 
 - Low-fidelity wireframes.
 - Mid-fidelity wireframes.
@@ -112,7 +144,9 @@ The application's interface and database structure will be planned using:
 
 Design artifacts are maintained in the [`docs/design`](docs/design/) directory.
 
-## Backend Project Structure
+## 6. Project Structure
+
+### Backend Project Structure
 
 The backend follows a modular structure to separate database configuration, data models, request handling, and authentication logic.
 
@@ -154,4 +188,45 @@ backend/
 | `index.js` | Configures and starts the Express server |
 | `package.json` | Defines project dependencies and scripts |
 
-*Note: The backend structure will evolve as development progresses.*
+### Frontend Project Structure
+
+The frontend uses a component-based structure to organize application pages, authentication state, and API communication.
+
+```text
+frontend/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── context/
+│   │   └── AuthContext.jsx
+│   ├── pages/
+│   │   ├── Login.jsx
+│   │   ├── Register.jsx
+│   │   ├── Dashboard.jsx
+│   │   └── ProjectDetails.jsx
+│   ├── services/
+│   │   └── api.js
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── .env
+├── .env.example
+├── package.json
+└── vite.config.js
+```
+
+**Folder responsibilities:**
+
+| Folder/File | Responsibility |
+|---|---|
+| `components/` | Reusable UI components |
+| `context/` | Global authentication state management |
+| `pages/` | Application page components |
+| `services/` | API communication configuration |
+| `App.jsx` | Application routing |
+| `main.jsx` | React application entry point |
+| `App.css` | Application-specific styling |
+| `index.css` | Global styling |
+
+*Note: The project structure will evolve as development progresses.*

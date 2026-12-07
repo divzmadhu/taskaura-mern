@@ -54,6 +54,7 @@
 | T034 | Integration | Connect and verify frontend functionality with backend APIs | High | TO DO |
 | T035 | Deployment | Deploy TaskAura and verify production functionality | High | TO DO |
 
+
 Additional tasks will be added when new work is identified.
 
 ## 3. Milestone Overview
@@ -111,6 +112,7 @@ Additional tasks will be added when new work is identified.
 | 2026-12-07 | T030 | Implemented the initial Dashboard with the logged-in user's username and Logout button; tested authenticated Dashboard display, logout, and redirection to Login |
 | 2026-12-07 | T030 | Connected the Dashboard to the protected GET /api/projects endpoint and displayed the logged-in user's projects; implemented loading, error, and empty-state handling and verified Student A's project appears in the browser |
 | 2026-12-07 | T031 | Implemented Project Details task fetching and display, including loading, error, and empty states; verified project navigation and the empty state in the browser |
+| 2026-12-07 | T032 | Implemented and tested frontend task creation, display, editing, and deletion for individual projects |
 
 
 ## 6. Major Milestone Activity Log

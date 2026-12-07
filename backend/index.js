@@ -24,8 +24,8 @@ import cors from 'cors';
 const app = express();
 
 
-// 2.2 Set the port number the server will listen on
-const port = 3000;
+// 2.2 Get the port number from environment variables
+const port = process.env.PORT;
 
 
 // 2.3 Middleware to parse incoming JSON request bodies and make the data available in req.body

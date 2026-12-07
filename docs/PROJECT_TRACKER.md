@@ -47,7 +47,7 @@
 | T028 | Authentication | Build Login and Registration forms and integrate authentication APIs | High | COMPLETED |
 | T029 | Authentication | Implement protected frontend routes | High | COMPLETED |
 | T029 | Authentication | Implement protected frontend routes | High | COMPLETED |
-| T030 | Frontend Development | Build Dashboard and project management interface | High | TO DO |
+| T030 | Frontend Development | Build Dashboard and project management interface | High | IN PROGRESS |
 | T031 | Frontend Development | Build task management interface | High | TO DO |
 | T032 | Frontend Development | Implement frontend validation and error handling | Medium | TO DO |
 | T033 | Frontend Development | Implement responsive styling and UI refinements | Medium | TO DO |
@@ -108,6 +108,7 @@ Additional tasks will be added when new work is identified.
 | 2026-12-07 | T028 | Successfully tested user registration, displayed the registration success message, and verified frontend login using Student A |
 | 2026-12-07 | T029 | Created reusable `ProtectedRoute.jsx` and protected Dashboard and Project Details routes; tested unauthenticated Dashboard access and confirmed redirection to Login |
 | 2026-12-07 | T029 | Implemented and tested protected Dashboard and Project Details routes, verifying authenticated access, session persistence after refresh, and redirection to Login when unauthenticated |
+| 2026-12-07 | T030 | Implemented the initial Dashboard with the logged-in user's username and Logout button; tested authenticated Dashboard display, logout, and redirection to Login |
 
 
 ## 6. Major Milestone Activity Log

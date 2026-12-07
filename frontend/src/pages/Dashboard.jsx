@@ -1,3 +1,6 @@
+// 3.1 Import React Router Link for project navigation
+import { Link } from 'react-router-dom'
+
 // 1. Import React Context hook
 import { useContext, useEffect, useState } from 'react'
 
@@ -79,12 +82,16 @@ function Dashboard() {
                             <div key={project._id}>
                                 <h3>{project.name}</h3>
                                 <p>{project.description}</p>
+
+                                <Link to={`/projects/${project._id}`}>
+                                    View Project
+                                </Link>
                             </div>
                         ))
                     )}
                 </div>
             )}
-            
+
         </div>
     )
 }

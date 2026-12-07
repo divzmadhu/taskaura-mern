@@ -11,6 +11,7 @@
 | TESTING | Awaiting verification |
 | COMPLETED | Finished and verified |
 | BLOCKED | Waiting for an issue to be resolved |
+| NOT STARTED |	Planned but not yet begun |
 
 ## 2. Development Tasks
 
@@ -36,6 +37,10 @@
 | T018 | Backend Development | Implement Task CRUD controllers | High | COMPLETED |
 | T019 | Backend Development | Configure protected Task API routes | High | COMPLETED |
 | T020 | Backend Testing | Test Task CRUD operations and ownership authorization | High | COMPLETED |
+| T021 | Frontend Development | Initialize React frontend using Vite                            | High     | COMPLETED |
+| T022 | Frontend Development | Install Axios and React Router dependencies                     | High     | COMPLETED |
+| T023 | Frontend Development | Configure Axios API service and frontend environment variables  | High     | COMPLETED |
+| T024 | Authentication       | Implement global authentication context using React Context API | High     | TO DO     |
 
 Additional tasks will be added when new work is identified.
 
@@ -78,6 +83,9 @@ Additional tasks will be added when new work is identified.
 | 2026-12-04 | T020 | Successfully tested Task CRUD operations using Postman and verified project-based task ownership and access restrictions with Student A and Student B |
 | 2026-12-04 | — | Completed Phase 1: Initial backend development, including authentication, project management, task management, and API testing |
 | 2026-12-04 | T006–T007 | Reviewed and refined the seven low-fidelity wireframes; navigation flow planning remains in progress |
+| 2026-12-06 | T021    | Initialized the React frontend using Vite and established the initial frontend folder structure           |
+| 2026-12-06 | T022    | Installed Axios for API communication and React Router for client-side navigation                        |
+| 2026-12-06 | T023    | Created a reusable Axios API service and configured the frontend API base URL using environment variables |
 
 
 ## 6. Major Milestone Activity Log
@@ -94,4 +102,5 @@ Additional tasks will be added when new work is identified.
 | 2026-12-04 | Backend Development – Phase 1 | Completed initial backend implementation, including authentication, project management, task management, and API testing | Completed |
 | 2026-12-03 | Low-Fidelity Design | Planned and documented seven application screens | Completed |
 | 2026-12-04 | Low-Fidelity Design Refinement | Reviewed and refined all seven application wireframes for consistency, clarity, and alignment with project requirements | Completed |
+| 2026-12-06 | Frontend Development – Initial Setup | Initialized the React application using Vite, installed frontend dependencies, established the initial folder structure, and configured the Axios API service | In Progress |
 

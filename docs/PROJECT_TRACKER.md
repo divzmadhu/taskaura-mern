@@ -44,8 +44,9 @@
 | T025 | Frontend Development | Configure JWT authorization interceptor for API requests | High | TESTING |
 | T026 | Frontend Development | Connect AuthProvider to the React application | High | COMPLETED |
 | T027 | Frontend Development | Configure and verify client-side routing | High | COMPLETED |
-| T028 | Authentication | Build Login and Registration forms and integrate authentication APIs | High | IN PROGRESS |
-| T029 | Authentication | Implement protected frontend routes | High | TO DO |
+| T028 | Authentication | Build Login and Registration forms and integrate authentication APIs | High | COMPLETED |
+| T029 | Authentication | Implement protected frontend routes | High | Completed |
+| T029 | Authentication | Implement protected frontend routes | High | TESTING |
 | T030 | Frontend Development | Build Dashboard and project management interface | High | TO DO |
 | T031 | Frontend Development | Build task management interface | High | TO DO |
 | T032 | Frontend Development | Implement frontend validation and error handling | Medium | TO DO |
@@ -104,6 +105,8 @@ Additional tasks will be added when new work is identified.
 | 2026-12-07 | T028 | Implemented the Login form with controlled inputs, loading state, error handling, and integration with the authentication context |
 | 2026-12-07 | T028 | Successfully tested frontend login using Student A and verified successful authentication and redirection to the Dashboard |
 | 2026-12-07 | — | Updated backend port configuration to read the port number from environment variables, resolving a frontend-to-backend connection issue |
+| 2026-12-07 | T028 | Successfully tested user registration, displayed the registration success message, and verified frontend login using Student A |
+| 2026-12-07 | T029 | Created reusable `ProtectedRoute.jsx` and protected Dashboard and Project Details routes; tested unauthenticated Dashboard access and confirmed redirection to Login |
 
 
 ## 6. Major Milestone Activity Log

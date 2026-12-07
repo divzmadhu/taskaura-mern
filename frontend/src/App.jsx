@@ -1,9 +1,47 @@
-export default function App(){
+// 1. Import React Router components
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+
+// 2. Import page components
+import Login from './pages/Login'
+import Register from './pages/Register'
+import Dashboard from './pages/Dashboard'
+import ProjectDetails from './pages/ProjectDetails'
+
+// 3. Configure application routes
+
+export default function App() {
   return (
-    <div>
-      <h1>TaskAura</h1>
-      <p>Where Intention Meets Action</p>
-    </div>
+    <>
+      <BrowserRouter>
+        <div>
+          <h1>TaskAura</h1>
+          <p>Where Intention Meets Action</p>
+        </div>
+
+
+
+        <Routes>
+
+          {/* 3.1 Login page */}
+          <Route path="/login" element={<Login />} />
+
+          {/* 3.2 Registration page */}
+          <Route path="/register" element={<Register />} />
+
+          {/* 3.3 Dashboard page */}
+          <Route path="/dashboard" element={<Dashboard />} />
+
+          {/* 3.4 Project details page */}
+          <Route path="/projects/:projectId" element={<ProjectDetails />} />
+
+          {/* 3.5 Redirect the home page to Login */}
+          <Route path="/" element={<Navigate to="/login" replace />} />
+
+        </Routes>
+      </BrowserRouter>
+
+    </>
   )
-  
 }
+
+

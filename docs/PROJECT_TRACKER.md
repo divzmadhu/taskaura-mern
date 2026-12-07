@@ -40,11 +40,11 @@
 | T021 | Frontend Development | Initialize React frontend using Vite                            | High     | COMPLETED |
 | T022 | Frontend Development | Install Axios and React Router dependencies                     | High     | COMPLETED |
 | T023 | Frontend Development | Configure Axios API service and frontend environment variables  | High     | COMPLETED |
-| T024 | Authentication | Implement global authentication context using React Context API | High | TESTING |
+| T024 | Authentication | Implement global authentication context using React Context API | High | COMPLETED |
 | T025 | Frontend Development | Configure JWT authorization interceptor for API requests | High | TESTING |
-| T026 | Frontend Development | Connect AuthProvider to the React application | High | TESTING |
+| T026 | Frontend Development | Connect AuthProvider to the React application | High | COMPLETED |
 | T027 | Frontend Development | Configure and verify client-side routing | High | COMPLETED |
-| T028 | Authentication | Build Login and Registration forms and integrate authentication APIs | High | TO DO |
+| T028 | Authentication | Build Login and Registration forms and integrate authentication APIs | High | IN PROGRESS |
 | T029 | Authentication | Implement protected frontend routes | High | TO DO |
 | T030 | Frontend Development | Build Dashboard and project management interface | High | TO DO |
 | T031 | Frontend Development | Build task management interface | High | TO DO |
@@ -101,6 +101,9 @@ Additional tasks will be added when new work is identified.
 | 2026-12-06 | T025 | Configured an Axios request interceptor to automatically attach JWT tokens to authenticated API requests |
 | 2026-12-06 | T026 | Connected AuthProvider to the React application to make authentication state and functions available throughout the frontend |
 | 2026-12-06 | T027 | Configured and verified client-side routing for Login, Registration, Dashboard, and Project Details pages, including the home-page redirect; successfully completed the Vite production build |
+| 2026-12-07 | T028 | Implemented the Login form with controlled inputs, loading state, error handling, and integration with the authentication context |
+| 2026-12-07 | T028 | Successfully tested frontend login using Student A and verified successful authentication and redirection to the Dashboard |
+| 2026-12-07 | — | Updated backend port configuration to read the port number from environment variables, resolving a frontend-to-backend connection issue |
 
 
 ## 6. Major Milestone Activity Log
@@ -119,4 +122,5 @@ Additional tasks will be added when new work is identified.
 | 2026-12-04 | Low-Fidelity Design Refinement | Reviewed and refined all seven application wireframes for consistency, clarity, and alignment with project requirements | Completed |
 | 2026-12-06 | Frontend Development – Initial Setup | Initialized the React application using Vite, installed frontend dependencies, established the initial folder structure, and configured the Axios API service | In Progress |
 | 2026-12-06 | Frontend Development – Routing and Authentication Foundation | Implemented the authentication context, configured JWT authorization, connected AuthProvider, established client-side routes, verified navigation, and completed a successful production build | In Progress |
+| 2026-12-07 | Frontend Authentication – Login | Implemented the Login form, connected it to the backend authentication API, resolved a backend port configuration issue, and verified successful login and Dashboard redirection | In Progress |
 

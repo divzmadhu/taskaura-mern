@@ -7,6 +7,9 @@ import Register from './pages/Register'
 import Dashboard from './pages/Dashboard'
 import ProjectDetails from './pages/ProjectDetails'
 
+// 2.1 Import ProtectedRoute component
+import ProtectedRoute from './components/ProtectedRoute'
+
 // 3. Configure application routes
 
 export default function App() {
@@ -28,12 +31,24 @@ export default function App() {
           {/* 3.2 Registration page */}
           <Route path="/register" element={<Register />} />
 
-          {/* 3.3 Dashboard page */}
-          <Route path="/dashboard" element={<Dashboard />} />
-
-          {/* 3.4 Project details page */}
-          <Route path="/projects/:projectId" element={<ProjectDetails />} />
-
+          {/* 3.3 Protected Dashboard page */}
+          <Route
+            path="/dashboard"
+            element={
+              <ProtectedRoute>
+                <Dashboard />
+              </ProtectedRoute>
+            }
+          />
+          {/* 3.4 Protected Project Details page */}
+          <Route
+            path="/projects/:projectId"
+            element={
+              <ProtectedRoute>
+                <ProjectDetails />
+              </ProtectedRoute>
+            }
+          />
           {/* 3.5 Redirect the home page to Login */}
           <Route path="/" element={<Navigate to="/login" replace />} />
 

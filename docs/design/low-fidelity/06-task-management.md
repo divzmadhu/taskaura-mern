@@ -14,7 +14,7 @@
 │               │                                          │
 │  Dashboard    │  My Tasks                                │
 │               │                                          │
-│  My Projects  │  [ + Create New Task ]                   │
+│  My Projects  │  [ + Create Task ]                       │
 │               │                                          │
 │  My Tasks     │  Filter*: [All Status v]                 │
 │               │  Project*: [All Projects v]              │

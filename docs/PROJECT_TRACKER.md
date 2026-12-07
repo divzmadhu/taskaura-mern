@@ -109,6 +109,8 @@ Additional tasks will be added when new work is identified.
 | 2026-12-07 | T029 | Created reusable `ProtectedRoute.jsx` and protected Dashboard and Project Details routes; tested unauthenticated Dashboard access and confirmed redirection to Login |
 | 2026-12-07 | T029 | Implemented and tested protected Dashboard and Project Details routes, verifying authenticated access, session persistence after refresh, and redirection to Login when unauthenticated |
 | 2026-12-07 | T030 | Implemented the initial Dashboard with the logged-in user's username and Logout button; tested authenticated Dashboard display, logout, and redirection to Login |
+| 2026-12-07 | T030 | Connected the Dashboard to the protected GET /api/projects endpoint and displayed the logged-in user's projects; implemented loading, error, and empty-state handling and verified Student A's project appears in the browser |
+| 2026-12-07 | T031 | Implemented Project Details task fetching and display, including loading, error, and empty states; verified project navigation and the empty state in the browser |
 
 
 ## 6. Major Milestone Activity Log
@@ -128,5 +130,3 @@ Additional tasks will be added when new work is identified.
 | 2026-12-06 | Frontend Development – Initial Setup | Initialized the React application using Vite, installed frontend dependencies, established the initial folder structure, and configured the Axios API service | In Progress |
 | 2026-12-06 | Frontend Development – Routing and Authentication Foundation | Implemented the authentication context, configured JWT authorization, connected AuthProvider, established client-side routes, verified navigation, and completed a successful production build | In Progress |
 | 2026-12-07 | Frontend Authentication – Login | Implemented the Login form, connected it to the backend authentication API, resolved a backend port configuration issue, and verified successful login and Dashboard redirection | In Progress |
-| 2026-12-07 | T030 | Connected the Dashboard to the protected GET /api/projects endpoint and displayed the logged-in user's projects; implemented loading, error, and empty-state handling and verified Student A's project appears in the browser |
-

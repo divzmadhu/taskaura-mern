@@ -46,13 +46,13 @@
 | T027 | Frontend Development | Configure and verify client-side routing | High | COMPLETED |
 | T028 | Authentication | Build Login and Registration forms and integrate authentication APIs | High | COMPLETED |
 | T029 | Authentication | Implement protected frontend routes | High | COMPLETED |
-| T029 | Authentication | Implement protected frontend routes | High | COMPLETED |
 | T030 | Frontend Development | Build Dashboard and project management interface | High | IN PROGRESS |
-| T031 | Frontend Development | Build task management interface | High | TO DO |
-| T032 | Frontend Development | Implement frontend validation and error handling | Medium | TO DO |
+| T031 | Frontend Development | Build task management interface | High | COMPLETED |
+| T032 | Frontend Development | Implement frontend validation and error handling | Medium | IN PROGRESS |
 | T033 | Frontend Development | Implement responsive styling and UI refinements | Medium | TO DO |
 | T034 | Integration | Connect and verify frontend functionality with backend APIs | High | TO DO |
 | T035 | Deployment | Deploy TaskAura and verify production functionality | High | TO DO |
+| T036 | Backend Development | Implement project-scoped duplicate-title validation for task creation and updates | Medium | TESTING |
 
 
 Additional tasks will be added when new work is identified.
@@ -112,7 +112,7 @@ Additional tasks will be added when new work is identified.
 | 2026-12-07 | T030 | Implemented the initial Dashboard with the logged-in user's username and Logout button; tested authenticated Dashboard display, logout, and redirection to Login |
 | 2026-12-07 | T030 | Connected the Dashboard to the protected GET /api/projects endpoint and displayed the logged-in user's projects; implemented loading, error, and empty-state handling and verified Student A's project appears in the browser |
 | 2026-12-07 | T031 | Implemented Project Details task fetching and display, including loading, error, and empty states; verified project navigation and the empty state in the browser |
-| 2026-12-07 | T032 | Implemented and tested frontend task creation, display, editing, and deletion for individual projects |
+| 2026-12-07 | T031 | Implemented and tested frontend task creation, display, editing, and deletion for individual projects |
 
 
 ## 6. Major Milestone Activity Log

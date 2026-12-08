@@ -40,6 +40,18 @@ const createTask = async (req, res) => {
             });
         }
 
+        // 8.1 Check whether a task with the same title already exists in this project
+        const existingTask = await Task.findOne({
+            project: projectId,
+            title: title.trim()
+        });
+
+        if (existingTask) {
+            return res.status(409).json({
+                message:"This task title is already used in this project. Please choose a different title."
+            });
+        }
+
         // 9. Create a new task
         const task = await Task.create({
             title,
@@ -131,6 +143,21 @@ const updateTask = async (req, res) => {
             return res.status(404).json({
                 message: "Task not found."
             });
+        }
+
+        // 21.1 Check whether another task in this project already has the same title
+        if (title !== undefined) {
+            const existingTask = await Task.findOne({
+                project: task.project,
+                title: title.trim(),
+                _id: { $ne: id }
+            });
+
+            if (existingTask) {
+                return res.status(409).json({
+                    message: "This task title is already used in this project. Please choose a different title."
+                });
+            }
         }
 
         // 22. Update the task details

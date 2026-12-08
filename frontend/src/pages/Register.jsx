@@ -7,6 +7,9 @@ import { Link, useNavigate } from 'react-router-dom'
 // 3. Import authentication context
 import { AuthContext } from '../context/AuthContext'
 
+// 3.1 Import TaskAura logo
+import taskAuraLogo from '../images/TaskAura-logo2.png'
+
 // 4. Create the Register page component
 function Register() {
 
@@ -62,80 +65,103 @@ function Register() {
     }
 
     return (
-        <div>
-            <h1>Create a TaskAura Account</h1>
+        <div className="login-page">
 
-            {/* 4.7 Registration form */}
-            <form onSubmit={handleSubmit}>
+            {/* 4.7 TaskAura branding */}
+            <div className="login-brand">
+                <img
+                    src={taskAuraLogo}
+                    alt="TaskAura logo"
+                    className="login-logo"
+                />
 
-                {/* 4.7.1 Username input */}
-                <div>
-                    <label htmlFor="username">Username</label>
-                    <input
-                        type="text"
-                        id="username"
-                        name="username"
-                        value={formData.username}
-                        onChange={(e) =>
-                            setFormData({
-                                ...formData,
-                                username: e.target.value
-                            })
-                        }
-                        required
-                    />
+                <div className="login-brand-text">
+                    <h1>
+                        Task<span className="aura-text">Aura</span>
+                    </h1>
+                    <p>Where Intention Meets Action</p>
                 </div>
+            </div>
 
-                {/* 4.7.2 Email input */}
-                <div>
-                    <label htmlFor="email">Email</label>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={(e) =>
-                            setFormData({
-                                ...formData,
-                                email: e.target.value
-                            })
-                        }
-                        required
-                    />
-                </div>
+            {/* 4.8 Registration card */}
+            <div className="login-card">
+                <h2>Create Your Account</h2>
 
-                {/* 4.7.3 Password input */}
-                <div>
-                    <label htmlFor="password">Password</label>
-                    <input
-                        type="password"
-                        id="password"
-                        name="password"
-                        value={formData.password}
-                        onChange={(e) =>
-                            setFormData({
-                                ...formData,
-                                password: e.target.value
-                            })
-                        }
-                        minLength={8}
-                        required
-                    />
-                </div>
+                <form onSubmit={handleSubmit} className="login-form">
 
-                {/* 4.7.4 Display registration errors */}
-                {error && <p role="alert">{error}</p>}
+                    {/* 4.8.1 Username input */}
+                    <div className="form-group">
+                        <label htmlFor="username">Username</label>
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            value={formData.username}
+                            onChange={(e) =>
+                                setFormData({
+                                    ...formData,
+                                    username: e.target.value
+                                })
+                            }
+                            required
+                        />
+                    </div>
 
-                {/* 4.7.5 Submit button */}
-                <button type="submit" disabled={loading}>
-                    {loading ? 'Registering...' : 'Register'}
-                </button>
-            </form>
+                    {/* 4.8.2 Email input */}
+                    <div className="form-group">
+                        <label htmlFor="email">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            value={formData.email}
+                            onChange={(e) =>
+                                setFormData({
+                                    ...formData,
+                                    email: e.target.value
+                                })
+                            }
+                            required
+                        />
+                    </div>
 
-            {/* 4.8 Login link */}
-            <p>
-                Already have an account? <Link to="/login">Login here</Link>
-            </p>
+                    {/* 4.8.3 Password input */}
+                    <div className="form-group">
+                        <label htmlFor="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            value={formData.password}
+                            onChange={(e) =>
+                                setFormData({
+                                    ...formData,
+                                    password: e.target.value
+                                })
+                            }
+                            minLength={8}
+                            required
+                        />
+                    </div>
+
+                    {/* 4.8.4 Display registration errors */}
+                    {error && <p role="alert">{error}</p>}
+
+                    {/* 4.8.5 Submit button */}
+                    <button
+                        type="submit"
+                        className="login-button"
+                        disabled={loading}
+                    >
+                        {loading ? 'Registering...' : 'Register'}
+                    </button>
+                </form>
+
+                {/* 4.9 Login link */}
+                <p className="register-prompt">
+                    Already have an account? <Link to="/login">Login here</Link>
+                </p>
+            </div>
         </div>
     )
 }

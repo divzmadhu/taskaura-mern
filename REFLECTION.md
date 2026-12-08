@@ -62,3 +62,61 @@ This stage helped me understand how the frontend and backend work together in a 
 I gained practical experience with React Context API for managing authentication state, Axios for API communication, and React Router for navigation.
 
 I also learned the importance of checking environment configurations and server settings when troubleshooting communication issues between different parts of an application.
+
+## 4. Project and Task Management
+
+This stage focused on implementing project and task management functionality, connecting the frontend with the backend, and ensuring that users can manage their own projects and tasks.
+
+### 4.1 Project Management
+
+I implemented the backend functionality for creating, retrieving, updating, and deleting projects.
+
+- Connected projects to their respective owners using user references.
+- Implemented ownership checks to ensure users can access and manage only their own projects.
+- Created frontend functionality to display user projects and navigate to individual project details.
+
+### 4.2 Task Management
+
+After implementing project management, I worked on adding task management functionality within individual projects.
+
+- Created the Task model with fields for title, description, status, and project reference.
+- Implemented backend operations for creating, retrieving, updating, and deleting tasks.
+- Connected tasks to their respective projects.
+- Built the frontend interface to create, display, edit, and delete tasks.
+- Added task status options: To Do, In Progress, and Done.
+
+### 4.3 Validation and Error Handling
+
+During testing, I identified the need to prevent users from creating multiple tasks with the same title within a project.
+
+I implemented duplicate-title validation in both the task creation and update operations.
+
+- Added backend checks to identify existing task titles within the same project.
+- Used appropriate error responses when duplicate titles were submitted.
+- Connected the backend error messages to the frontend so users could understand why an operation was unsuccessful.
+- Added a success notification after a task is updated successfully.
+
+### 4.4 Testing and Verification
+
+I tested the task management functionality using both Postman and the browser.
+
+The testing included:
+
+- Creating and retrieving tasks.
+- Updating tasks with unique titles.
+- Attempting to create tasks with duplicate titles.
+- Attempting to update tasks using titles already assigned to other tasks in the same project.
+- Verifying that duplicate-title error messages were displayed correctly on the frontend.
+- Confirming that successful task updates displayed a confirmation message.
+
+These tests helped me verify that the frontend and backend were communicating correctly and that the validation logic worked as expected.
+
+### 4.5 Key Learnings
+
+This stage helped me better understand how related data models work together in a MERN application.
+
+I gained practical experience implementing CRUD operations, establishing relationships between users, projects, and tasks, and applying ownership checks in backend controllers.
+
+I also learned that validation should not rely entirely on the frontend. Backend validation is important for maintaining data consistency, even when requests are submitted through tools such as Postman.
+
+Another important learning was the value of providing clear feedback to users after successful or unsuccessful operations.

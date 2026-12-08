@@ -6,6 +6,7 @@ import Login from './pages/Login'
 import Register from './pages/Register'
 import Dashboard from './pages/Dashboard'
 import ProjectDetails from './pages/ProjectDetails'
+import './App.css'
 
 // 2.1 Import ProtectedRoute component
 import ProtectedRoute from './components/ProtectedRoute'
@@ -16,10 +17,10 @@ export default function App() {
   return (
     <>
       <BrowserRouter>
-        <div>
+        {/* <div>
           <h1>TaskAura</h1>
           <p>Where Intention Meets Action</p>
-        </div>
+        </div> */}
 
 
 

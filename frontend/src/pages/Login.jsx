@@ -7,6 +7,9 @@ import { Link, useNavigate, useLocation } from 'react-router-dom'
 // 3. Import authentication context
 import { AuthContext } from '../context/AuthContext'
 
+// 3.1 Import TaskAura logo
+import taskAuraLogo from '../images/TaskAura-logo2.png'
+
 // 4. Create the Login page component
 function Login() {
     // 4.1 Access the login function from AuthContext
@@ -60,63 +63,85 @@ function Login() {
     }
 
     return (
-        <div>
-            <h1>Login to TaskAura</h1>
+        <div className="login-page">
+            <div className="login-brand">
+                <img
+                    src={taskAuraLogo}
+                    alt="TaskAura logo"
+                    className="login-logo"
+                />
+
+                <div className="login-brand-text">
+
+                    <h1>TaskAura</h1>
+                    <p>Where Intention Meets Action</p>
+                </div>
+            </div>
             {/* 4.10 Display registration success message */}
-            {successMessage && (
-                <p role="status">{successMessage}</p>
-            )}
+            <div className="login-card">
+                <h2>Welcome Back</h2>
 
-            {/* 4.8 Login form */}
-            <form onSubmit={handleSubmit}>
-                {/* 4.8.1 Email input */}
-                <div>
-                    <label htmlFor="email">Email</label>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={(e) =>
-                            setFormData({
-                                ...formData,
-                                email: e.target.value
-                            })
-                        }
-                        required
-                    />
-                </div>
-                {/* 4.8.2 Password input */}
-                <div>
-                    <label htmlFor="password">Password</label>
-                    <input
-                        type="password"
-                        id="password"
-                        name="password"
-                        value={formData.password}
-                        onChange={(e) =>
-                            setFormData({
-                                ...formData,
-                                password: e.target.value
-                            })
-                        }
-                        required
-                    />
-                </div>
+                {successMessage && (
+                    <p className="success-message" role="status">
+                        {successMessage}
+                    </p>
+                )}
 
-                {/* 4.8.3 Display login errors */}
-                {error && <p role="alert">{error}</p>}
+                {/* 4.8 Login form */}
+                <form className="login-form" onSubmit={handleSubmit}>
+                    {/* 4.8.1 Email input */}
+                    <div className="form-group">
+                        <label htmlFor="email">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            value={formData.email}
+                            onChange={(e) =>
+                                setFormData({
+                                    ...formData,
+                                    email: e.target.value
+                                })
+                            }
+                            required
+                        />
+                    </div>
+                    {/* 4.8.2 Password input */}
+                    <div className="form-group">
+                        <label htmlFor="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            value={formData.password}
+                            onChange={(e) =>
+                                setFormData({
+                                    ...formData,
+                                    password: e.target.value
+                                })
+                            }
+                            required
+                        />
+                    </div>
 
-                {/* 4.8.4 Submit button */}
-                <button type="submit" disabled={loading}>
-                    {loading ? 'Logging in...' : 'Login'}
-                </button>
-            </form>
+                    {/* 4.8.3 Display login errors */}
+                    {error && <p className="error-message" role="alert">{error}</p>}
 
-            {/* 4.9 Registration link */}
-            <p>
-                Don't have an account? <Link to="/register">Register here</Link>
-            </p>
+                    {/* 4.8.4 Submit button */}
+                    <button
+                        className="login-button"
+                        type="submit"
+                        disabled={loading}
+                    >
+                        {loading ? 'Logging in...' : 'Login'}
+                    </button>
+                </form>
+
+                {/* 4.9 Registration link */}
+                <p className="register-prompt">
+                    Don't have an account? <Link to="/register">Register here</Link>
+                </p>
+            </div>
         </div>
     )
 }

@@ -32,6 +32,9 @@ function ProjectDetails() {
     // 4.2.4 Track the task currently being edited
     const [editingTaskId, setEditingTaskId] = useState(null)
 
+    // 4.2.5 Store a task update success message
+    const [successMessage, setSuccessMessage] = useState('')
+
     // 4.3 Track the task loading status
     const [loading, setLoading] = useState(true)
 
@@ -123,24 +126,33 @@ function ProjectDetails() {
     const handleUpdate = async (event) => {
         event.preventDefault()
 
+        // 4.5.8.0 Set the task submission status
         setCreating(true)
+
+        // 4.5.8.0.1 Clear any previous error message
         setCreateError('')
+
+        // 4.5.8.0.2 Clear the previous success message
+        setSuccessMessage('')
 
         try {
             // 4.5.8.1 Send the updated task to the backend
             await API.put(`/tasks/${editingTaskId}`, taskForm)
 
-            // 4.5.8.2 Reset the editing state
+            // 4.5.8.2 Display a success message
+            setSuccessMessage('Task updated successfully!')
+
+            // 4.5.8.3 Reset the editing state
             setEditingTaskId(null)
 
-            // 4.5.8.3 Reset the form
+            // 4.5.8.4 Reset the form
             setTaskForm({
                 title: '',
                 description: '',
                 status: 'To Do'
             })
 
-            // 4.5.8.4 Refresh the project's tasks
+            // 4.5.8.5 Refresh the project's tasks
             await fetchTasks()
         } catch (error) {
             setCreateError(
@@ -247,7 +259,11 @@ function ProjectDetails() {
                 )}
             </form>
 
+            {/* 4.11 Display a task creation, update, or deletion error */}
             {createError && <p>{createError}</p>}
+
+            {/* 4.12 Display a task update success message */}
+            {successMessage && <p>{successMessage}</p>}
 
             {/* 4.7 Display a loading message */}
             {loading && <p>Loading tasks...</p>}

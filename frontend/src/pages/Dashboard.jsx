@@ -1,11 +1,8 @@
 // 3.1 Import React Router Link for project navigation
 import { Link } from 'react-router-dom'
 
-// 1. Import React Context hook
-import { useContext, useEffect, useState } from 'react'
-
-// 2. Import authentication context
-import { AuthContext } from '../context/AuthContext'
+// 2. Import React hooks
+import { useEffect, useState } from 'react'
 
 // 3. Import the reusable API instance
 import API from '../services/api'
@@ -51,45 +48,54 @@ function Dashboard() {
         fetchProjects()
     }, [])
 
-    // 4.6 Access the logged-in user
-    const { user, logout } = useContext(AuthContext)
 
     return (
-        <div>
-            <h1>TaskAura Dashboard</h1>
+        <div className="dashboard-page">
 
-            {/* 4.7 Display the logged-in user's username */}
-            <p>Welcome, {user?.username}!</p>
+            {/* 4.6 Dashboard welcome section */}
+            <section className="dashboard-welcome">
+                <h1>Welcome to TaskAura!</h1>
+                <p>Organize your work, manage your projects, and make progress every day.</p>
+            </section>
 
-            {/* 4.8 Log out the current user */}
-            <button onClick={logout}>Logout</button>
+            {/* 4.7 Display project loading status */}
+            {loading && <p className="dashboard-message">Loading projects...</p>}
 
-            {/* 4.9 Display a loading message while projects are being fetched */}
-            {loading && <p>Loading projects...</p>}
+            {/* 4.8 Display project fetching errors */}
+            {error && <p className="dashboard-error">{error}</p>}
 
-            {/* 4.10 Display an error if project fetching fails */}
-            {error && <p>{error}</p>}
-
-            {/* 4.11 Display the user's projects */}
+            {/* 4.9 Display the user's projects */}
             {!loading && !error && (
-                <div>
-                    <h2>My Projects</h2>
+                <section className="dashboard-projects">
+
+                    <div className="dashboard-section-header">
+                        <h2>My Projects</h2>
+                    </div>
 
                     {projects.length === 0 ? (
-                        <p>No projects found. Create your first project!</p>
+                        <div className="dashboard-empty">
+                            <h3>No projects yet</h3>
+                            <p>Create your first project and start organizing your work!</p>
+                        </div>
                     ) : (
-                        projects.map((project) => (
-                            <div key={project._id}>
-                                <h3>{project.name}</h3>
-                                <p>{project.description}</p>
+                        <div className="project-grid">
+                            {projects.map((project) => (
+                                <div className="project-card" key={project._id}>
+                                    <h3>{project.name}</h3>
+                                    <p>{project.description}</p>
 
-                                <Link to={`/projects/${project._id}`}>
-                                    View Project
-                                </Link>
-                            </div>
-                        ))
+                                    <Link
+                                        to={`/projects/${project._id}`}
+                                        className="project-link"
+                                    >
+                                        View Project
+                                    </Link>
+                                </div>
+                            ))}
+                        </div>
                     )}
-                </div>
+
+                </section>
             )}
 
         </div>

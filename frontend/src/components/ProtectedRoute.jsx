@@ -7,6 +7,9 @@ import { Navigate } from 'react-router-dom'
 // 3. Import authentication context
 import { AuthContext } from '../context/AuthContext'
 
+// 3.1 Import Navbar component
+import Navbar from './Navbar'
+
 // 4. Create the ProtectedRoute component
 function ProtectedRoute({ children }) {
 
@@ -18,8 +21,13 @@ function ProtectedRoute({ children }) {
         return <Navigate to="/login" replace />
     }
 
-    // 4.3 Render the protected page
-    return children
+    // 4.3 Render Navbar and the protected page
+    return (
+        <>
+            <Navbar />
+            {children}
+        </>
+    )
 }
 
 // 5. Export the ProtectedRoute component

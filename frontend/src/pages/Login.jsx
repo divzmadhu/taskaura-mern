@@ -73,7 +73,9 @@ function Login() {
 
                 <div className="login-brand-text">
 
-                    <h1>TaskAura</h1>
+                    <h1>
+                        Task<span className="aura-text">Aura</span>
+                    </h1>
                     <p>Where Intention Meets Action</p>
                 </div>
             </div>

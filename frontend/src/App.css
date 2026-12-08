@@ -7,17 +7,19 @@
   padding: 20px;
   background-color: #f7f5fc;
 }
+
 /* Login brand - horizontal layout */
 .login-brand {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 15px;
+  gap: 14px;
   margin-bottom: 25px;
+  transform: translateX(-12px);
 }
 
 .login-brand-text h1 {
-  color: #29243a;
+  color: #1e293b;
   margin: 0 0 5px;
   font-size: 32px;
   font-weight: 800;
@@ -28,6 +30,13 @@
   margin: 0;
   font-size: 13px;
   letter-spacing: 0.5px;
+}
+
+.aura-text {
+  background: linear-gradient(135deg, #6d4aff 0%, #2563eb 55%, #06b6d4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .login-card {
@@ -77,39 +86,41 @@
   font-weight: 600;
 }
 
-.login-button {
-  padding: 10px;
-  background-color: #7956b8;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 15px;
-}
-
-.login-button:hover {
-  background-color: #62439b;
-}
-
 .register-prompt {
   text-align: center;
   margin-top: 20px;
   color: #716b80;
 }
 
-/* 
-/* TaskAura logo */
-.login-logo {
-  width: 75px;
-  height: 75px;
-  object-fit: contain;
-  display: block;
-  margin: 0;
-} */
-
 .login-logo {
   width: 65px;
   height: 65px;
   object-fit: contain;
-  mix-blend-mode: multiply;
+}
+
+.register-prompt a {
+  color: #7956b8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-prompt a:hover {
+  text-decoration: underline;
+}
+
+.login-button {
+  padding: 11px;
+  background: linear-gradient(135deg, #6d4aff, #7956b8);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.login-button:hover {
+  background: linear-gradient(135deg, #5938dc, #62439b);
+  transform: translateY(-1px);
 }

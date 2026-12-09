@@ -150,3 +150,50 @@ I completed the authentication flow and protected application pages.
 - Implemented registration and login pages.
 - Stored the authentication token in local storage.
 - Configured Axios to attach the JWT to protected API
+
+### 5.4 Dashboard Search and Filtering
+
+After implementing the main project and task management functionality, I worked on improving the Dashboard experience.
+
+- Added search functionality to help users find tasks.
+- Implemented status filtering to organize tasks based on their progress.
+- Improved the dashboard experience by making project and task information easier to navigate.
+
+This helped me understand how frontend filtering and search functionality can improve the usability of an application.
+
+### 5.5 Sample Demo Data
+
+I added an optional sample data feature to help users explore TaskAura with example projects and tasks.
+
+- Implemented functionality to load sample project and task data.
+- Provided sample records with different task statuses.
+- Added user-facing information explaining how sample data works.
+
+This feature helped me understand how sample data can make an application easier to explore and demonstrate.
+
+### 5.6 Deployment
+
+After developing the main application features, I deployed the TaskAura frontend and backend using Render.
+
+- Deployed the backend service.
+- Deployed the React frontend.
+- Configured the production environment.
+- Verified that both services were successfully deployed.
+
+This stage gave me practical experience moving a full-stack application from local development to a hosted environment.
+
+### 5.7 Key Learnings
+
+Throughout the development of TaskAura, I gained experience working across the different layers of a MERN application.
+
+I became more comfortable connecting frontend components to backend APIs, managing authentication state, handling errors, and working with related MongoDB models.
+
+I also learned that building an application involves more than implementing individual features. Testing, debugging, deployment, and documentation are equally important parts of the development process.
+
+## 6. Future Enhancements
+
+Although the main TaskAura functionality has been implemented, there are opportunities to improve the user experience further.
+
+- **Project Details Interface:** Replace the always-visible task creation form with a compact "+ Create New Task" button that opens a form only when needed, using a modal or collapsible section.
+- **Dashboard Improvements:** Continue refining the dashboard layout and filtering experience.
+- **Testing:** Complete additional verification of search, filters, sample data behavior, and multi-user data isolation.

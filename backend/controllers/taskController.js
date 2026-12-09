@@ -48,7 +48,7 @@ const createTask = async (req, res) => {
 
         if (existingTask) {
             return res.status(409).json({
-                message:"This task title is already used in this project. Please choose a different title."
+                message: "This task title is already used in this project. Please choose a different title."
             });
         }
 
@@ -228,10 +228,55 @@ const deleteTask = async (req, res) => {
 
 };
 
+// 30.1 Create a controller function to retrieve one task
+const getTaskById = async (req, res) => {
+
+    try {
+        // 30.2 Get the task ID from the request parameters
+        const { id } = req.params
+
+        // 30.3 Validate the task ID format
+        if (!mongoose.Types.ObjectId.isValid(id)) {
+            return res.status(400).json({
+                message: "Invalid task ID."
+            })
+        }
+
+        // 30.4 Find the task using its ID
+        const task = await Task.findById(id)
+
+        if (!task) {
+            return res.status(404).json({
+                message: "Task not found."
+            })
+        }
+
+        // 30.5 Check whether the logged-in user owns the task's project
+        const project = await Project.findOne({
+            _id: task.project,
+            owner: req.user.id
+        })
+
+        if (!project) {
+            return res.status(404).json({
+                message: "Task not found."
+            })
+        }
+
+        // 30.6 Send the retrieved task as the response
+        res.status(200).json(task)
+
+    } catch (error) {
+        res.status(500).json({ message: error.message })
+    }
+
+}
+
 // 31. Export controller functions for use in task routes
 export {
     createTask,
     getMyTasks,
+    getTaskById,
     updateTask,
     deleteTask
 };

@@ -6,10 +6,19 @@ import Login from './pages/Login'
 import Register from './pages/Register'
 import Dashboard from './pages/Dashboard'
 import ProjectDetails from './pages/ProjectDetails'
-import './App.css'
 
 // 2.1 Import ProtectedRoute component
 import ProtectedRoute from './components/ProtectedRoute'
+
+// 2.2 Import Projects page component
+import Projects from './pages/Projects'
+
+// 2.3 Import session-expired overlay component
+import SessionExpiredOverlay from './components/SessionExpiredOverlay'
+
+// 2.4 Import application styles
+import './App.css'
+
 
 // 3. Configure application routes
 
@@ -41,7 +50,18 @@ export default function App() {
               </ProtectedRoute>
             }
           />
-          {/* 3.4 Protected Project Details page */}
+
+          {/* 3.4 Protected My Projects page */}
+          <Route
+            path="/projects"
+            element={
+              <ProtectedRoute>
+                <Projects />
+              </ProtectedRoute>
+            }
+          />
+
+          {/* 3.5 Protected Project Details page */}
           <Route
             path="/projects/:projectId"
             element={
@@ -50,10 +70,12 @@ export default function App() {
               </ProtectedRoute>
             }
           />
-          {/* 3.5 Redirect the home page to Login */}
+          {/* 3.6 Redirect the home page to Login */}
           <Route path="/" element={<Navigate to="/login" replace />} />
 
         </Routes>
+        {/* 4. Display the session-expired overlay */}
+        <SessionExpiredOverlay />
       </BrowserRouter>
 
     </>

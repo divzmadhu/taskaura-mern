@@ -35,7 +35,7 @@ function Navbar() {
             {/* 4.3 Navigation links */}
             <div className="navbar-links">
                 <Link to="/dashboard">Dashboard</Link>
-                <Link to="/dashboard">My Projects</Link>
+                <Link to="/projects">My Projects</Link>
             </div>
 
             {/* 4.4 User information and logout */}

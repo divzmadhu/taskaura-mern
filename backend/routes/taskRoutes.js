@@ -5,6 +5,7 @@ import { Router } from "express";
 import {
     createTask,
     getMyTasks,
+    getTaskById,
     updateTask,
     deleteTask
 } from "../controllers/taskController.js";
@@ -22,6 +23,9 @@ router.post("/", authMiddleware, createTask);
 
 // Retrieve all tasks belonging to a project
 router.get("/:projectId", authMiddleware, getMyTasks);
+
+// Retrieve one task by its ID
+router.get("/single/:id", authMiddleware, getTaskById);
 
 // Update an existing task
 router.put("/:id", authMiddleware, updateTask);

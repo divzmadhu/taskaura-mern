@@ -307,3 +307,303 @@
   height: 42px;
   object-fit: contain;
 }
+
+/* Project Details - Task Form */
+.task-form {
+  max-width: 650px;
+  padding: 25px;
+  margin-bottom: 35px;
+  background-color: #ffffff;
+  border: 1px solid #e8e3f0;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(41, 36, 58, 0.05);
+}
+
+.task-form-heading {
+  margin-bottom: 20px;
+  color: #29243a;
+  font-size: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  color: #4b4559;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #d8d1e3;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-group textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #7956b8;
+  box-shadow: 0 0 0 3px rgba(121, 86, 184, 0.12);
+}
+
+.task-submit-button,
+.task-cancel-button {
+  padding: 10px 17px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.task-submit-button {
+  background: linear-gradient(135deg, #6d4aff, #7956b8);
+  color: #ffffff;
+}
+
+.task-submit-button:hover {
+  background: linear-gradient(135deg, #5938dc, #62439b);
+}
+
+.task-cancel-button {
+  margin-left: 10px;
+  background-color: #eeeaf4;
+  color: #514866;
+}
+
+.task-cancel-button:hover {
+  background-color: #e2dced;
+}
+
+.task-submit-button:disabled,
+.task-cancel-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Project Details - Page Heading */
+.project-details-heading {
+  color: #1e293b;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.project-details-description {
+  color: #716b80;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+/* Project Details - Task Section */
+.project-tasks-section {
+  margin-top: 35px;
+}
+
+.project-tasks-heading {
+  color: #29243a;
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+/* Project Details page layout */
+.project-details-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px;
+  min-height: calc(100vh - 65px);
+  background-color: #f7f5fc;
+  box-sizing: border-box;
+}
+
+/* Task creation and editing form */
+.task-form {
+  max-width: 700px;
+  padding: 28px;
+  background-color: #ffffff;
+  border: 1px solid #e8e3f0;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(41, 36, 58, 0.05);
+  box-sizing: border-box;
+}
+
+.task-form-heading {
+  color: #29243a;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.task-form .form-group {
+  margin-bottom: 20px;
+}
+
+.task-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #29243a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.task-form input,
+.task-form textarea,
+.task-form select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #d8d1e5;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.task-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Task form buttons */
+.task-submit-button {
+  padding: 11px 20px;
+  background: linear-gradient(135deg, #6d4aff, #7956b8);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.task-submit-button:hover {
+  background: linear-gradient(135deg, #5938dc, #62439b);
+}
+
+.task-cancel-button {
+  margin-left: 12px;
+  padding: 11px 20px;
+  background-color: #ffffff;
+  color: #716b80;
+  border: 1px solid #d8d1e5;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* 8. Style the Project Tasks section */
+.project-tasks-section {
+  margin-top: 40px;
+}
+
+/* 8.1 Style the Project Tasks heading */
+.project-tasks-heading {
+  color: #29243a;
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+/* 8.2 Style individual task cards */
+.task-card {
+  margin-bottom: 18px;
+  padding: 22px;
+  background-color: #ffffff;
+  border: 1px solid #e8e3f0;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(41, 36, 58, 0.05);
+}
+
+/* 8.3 Style task titles */
+.task-card h3 {
+  color: #29243a;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* 8.4 Style task descriptions and status */
+.task-card p {
+  color: #716b80;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+/* 8.5 Style task action buttons */
+.task-card button {
+  margin-right: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #7956b8;
+  color: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* 1. Session-expired overlay */
+.session-expired-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* 2. Session-expired message box */
+.session-expired-modal {
+    background-color: white;
+    padding: 35px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* 3. Message heading */
+.session-expired-modal h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* 4. Message paragraph */
+.session-expired-modal p {
+    margin-bottom: 25px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* 5. Login-again button */
+.session-expired-modal button {
+    padding: 12px 24px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* 6. Login-again button hover effect */
+.session-expired-modal button:hover {
+    background-color: #1d4ed8;
+}

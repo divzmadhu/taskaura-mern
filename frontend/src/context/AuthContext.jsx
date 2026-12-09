@@ -1,8 +1,8 @@
 // 1. Import React Context and state hooks
-import { createContext, useState } from 'react'
+import { createContext, useEffect, useState } from 'react'
 
 // 2. Import the configured Axios API service
-import API from '../services/api'
+import API, { setUnauthorizedHandler } from '../services/api'
 
 // 3. Create the authentication context
 export const AuthContext = createContext()
@@ -20,6 +20,24 @@ export const AuthProvider = ({ children }) => {
     const [token, setToken] = useState(
         () => localStorage.getItem('token')
     )
+
+    // 4.3 Track whether the user's session has expired
+    const [sessionExpired, setSessionExpired] = useState(false)
+
+    // 4.4 Register a handler for expired authentication
+    useEffect(() => {
+        setUnauthorizedHandler(() => {
+
+            // 4.4.1 Clear stored authentication information
+            localStorage.removeItem('token')
+            localStorage.removeItem('user')
+
+            // 4.4.2 Activate the session-expired message
+            setSessionExpired(true)
+        })
+
+        return () => setUnauthorizedHandler(null)
+    }, [])
 
     // 5. Register a new user
     const register = async (userData) => {
@@ -41,6 +59,7 @@ export const AuthProvider = ({ children }) => {
         // 6.2 Update authentication state
         setToken(token)
         setUser(user)
+        setSessionExpired(false)
 
         return response.data
     }
@@ -55,6 +74,7 @@ export const AuthProvider = ({ children }) => {
         // 7.2 Reset authentication state
         setToken(null)
         setUser(null)
+        setSessionExpired(false)
     }
 
     // 8. Provide authentication information to child components
@@ -64,6 +84,7 @@ export const AuthProvider = ({ children }) => {
                 user,
                 token,
                 isAuthenticated: Boolean(token),
+                sessionExpired,
                 register,
                 login,
                 logout

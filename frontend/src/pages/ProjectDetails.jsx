@@ -199,14 +199,29 @@ function ProjectDetails() {
     }, [projectId])
 
     return (
-        <div>
-            <h1>Project Details</h1>
+        <div className="project-details-page">
+            <h1 className="project-details-heading">Project Details</h1>
+            <p className="project-details-description">
+                Manage your project tasks and track your progress.
+            </p>
+
+            {/* 4.7 Display a loading message */}
+            {loading && <p>Loading tasks...</p>}
+
+            {/* 4.8 Display an error message */}
+            {error && <p>{error}</p>}
 
             {/* 4.10 Display the task creation and editing form */}
-            <h2>{editingTaskId ? 'Edit Task' : 'Create a New Task'}</h2>
+            <h2 className="task-form-heading">
+                {editingTaskId ? 'Edit Task' : 'Create a New Task'}
+            </h2>
 
-            <form onSubmit={editingTaskId ? handleUpdate : handleSubmit}>
-                <div>
+            <form
+                className="task-form"
+                onSubmit={editingTaskId ? handleUpdate : handleSubmit}
+            >
+                {/* 4.10.1 Display the task title field */}
+                <div className="form-group">
                     <label htmlFor="title">Task Title</label>
                     <input
                         type="text"
@@ -218,7 +233,8 @@ function ProjectDetails() {
                     />
                 </div>
 
-                <div>
+                {/* 4.10.2 Display the task description field */}
+                <div className="form-group">
                     <label htmlFor="description">Description</label>
                     <textarea
                         id="description"
@@ -228,7 +244,8 @@ function ProjectDetails() {
                     />
                 </div>
 
-                <div>
+                {/* 4.10.3 Display the task status field */}
+                <div className="form-group">
                     <label htmlFor="status">Status</label>
                     <select
                         id="status"
@@ -242,15 +259,22 @@ function ProjectDetails() {
                     </select>
                 </div>
 
-                <button type="submit" disabled={creating}>
+                {/* 4.10.4 Display the task submit button */}
+                <button
+                    type="submit"
+                    className="task-submit-button"
+                    disabled={creating}
+                >
                     {creating
                         ? (editingTaskId ? 'Updating...' : 'Creating...')
                         : (editingTaskId ? 'Update Task' : 'Create Task')}
                 </button>
 
+                {/* 4.10.5 Display the cancel editing button */}
                 {editingTaskId && (
                     <button
                         type="button"
+                        className="task-cancel-button"
                         onClick={handleCancelEdit}
                         disabled={creating}
                     >
@@ -265,22 +289,16 @@ function ProjectDetails() {
             {/* 4.12 Display a task update success message */}
             {successMessage && <p>{successMessage}</p>}
 
-            {/* 4.7 Display a loading message */}
-            {loading && <p>Loading tasks...</p>}
-
-            {/* 4.8 Display an error message */}
-            {error && <p>{error}</p>}
-
             {/* 4.9 Display the project's tasks */}
             {!loading && !error && (
-                <div>
-                    <h2>Project Tasks</h2>
+                <div className="project-tasks-section">
+                    <h2 className="project-tasks-heading">Project Tasks</h2>
 
                     {tasks.length === 0 ? (
                         <p>No tasks found for this project.</p>
                     ) : (
                         tasks.map((task) => (
-                            <div key={task._id}>
+                            <div className="task-card" key={task._id}>
                                 <h3>{task.title}</h3>
                                 <p>{task.description}</p>
                                 <p>Status: {task.status}</p>

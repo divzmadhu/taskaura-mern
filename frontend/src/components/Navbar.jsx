@@ -2,7 +2,7 @@
 import { useContext } from 'react'
 
 // 2. Import React Router Link
-import { Link } from 'react-router-dom'
+import { Link, NavLink } from 'react-router-dom'
 
 // 3. Import authentication context
 import { AuthContext } from '../context/AuthContext'
@@ -34,8 +34,13 @@ function Navbar() {
 
             {/* 4.3 Navigation links */}
             <div className="navbar-links">
-                <Link to="/dashboard">Dashboard</Link>
-                <Link to="/projects">My Projects</Link>
+                <NavLink to="/dashboard" end>
+                    Dashboard
+                </NavLink>
+
+                <NavLink to="/projects">
+                    My Projects
+                </NavLink>
             </div>
 
             {/* 4.4 User information and logout */}

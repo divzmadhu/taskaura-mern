@@ -222,8 +222,8 @@ function Dashboard() {
                 <section className="dashboard-projects">
 
                     <div className="dashboard-section-header">
-                        <h2>My Projects</h2>
-                        <Link to="/projects" className="project-link">
+                        <h2>Recent Projects</h2>
+                        <Link to="/all-projects" className="project-link">
                             View All Projects
                         </Link>
                     </div>

@@ -16,6 +16,9 @@ import Projects from './pages/Projects'
 // 2.3 Import session-expired overlay component
 import SessionExpiredOverlay from './components/SessionExpiredOverlay'
 
+// 2.5 Import All Projects page component
+import AllProjects from './pages/AllProjects'
+
 // 2.4 Import application styles
 import './App.css'
 
@@ -67,6 +70,16 @@ export default function App() {
             element={
               <ProtectedRoute>
                 <ProjectDetails />
+              </ProtectedRoute>
+            }
+          />
+
+          {/* 3.5.1 Protected All Projects page */}
+          <Route
+            path="/all-projects"
+            element={
+              <ProtectedRoute>
+                <AllProjects />
               </ProtectedRoute>
             }
           />

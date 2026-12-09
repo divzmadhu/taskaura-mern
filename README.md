@@ -62,6 +62,11 @@ The live application has been tested to verify the main registration, login, pro
 - Prevent duplicate task titles within the same project.
 - Protect task operations through project ownership checks.
 
+### Additional Features
+- **Dashboard Task Search:** Search for tasks by title.
+- **Task Status Filters:** Filter tasks by To Do, In Progress, and Done status.
+- **Sample Demo Data:** Load sample projects and tasks to explore the application without manually creating all the data.
+
 ## 6. Technology Stack
 
 | Category | Technologies |

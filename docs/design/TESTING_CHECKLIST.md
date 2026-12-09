@@ -138,6 +138,10 @@ Avoid including personal or sensitive information.
 
 Testing is completed.
 
+## 6. Testing Progress
+
+Core backend and frontend functionality has been tested. Some additional verification, regression testing, and final end-to-end testing remain pending.
+
 | Testing Category | Status |
 |---|---|
 | Authentication API Testing | Verified |

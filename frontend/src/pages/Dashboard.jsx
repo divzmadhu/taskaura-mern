@@ -169,22 +169,27 @@ function Dashboard() {
         }
     }
 
-    // 4.5 Fetch projects when the Dashboard first loads
+    // 4.6 Fetch projects when the Dashboard first loads
     useEffect(() => {
         fetchProjects()
     }, [])
+
+    // 4.6.1 Get the three most recently updated projects
+    const recentProjects = [...projects]
+        .sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt))
+        .slice(0, 3)
 
 
     return (
         <div className="dashboard-page">
 
-            {/* 4.6 Dashboard welcome section */}
+            {/* 4.7 Dashboard welcome section */}
             <section className="dashboard-welcome">
                 <h1>Welcome to TaskAura!</h1>
                 <p>Organize your work, manage your projects, and make progress every day.</p>
             </section>
 
-            {/* 4.6.1 Optional sample data section */}
+            {/* 4.8 Optional sample data section */}
             <section className="demo-data-section">
                 <h2>Explore TaskAura</h2>
                 <p>
@@ -200,24 +205,27 @@ function Dashboard() {
                     {creatingDemo ? 'Creating Sample Data...' : 'Load Sample Data'}
                 </button>
 
-                {/* 4.6.2 Display demo data success or error message */}
+                {/* 4.8.1 Display demo data success or error message */}
                 {demoMessage && (
                     <p className="dashboard-message">{demoMessage}</p>
                 )}
             </section>
 
-            {/* 4.7 Display project loading status */}
+            {/* 4.9 Display project loading status */}
             {loading && <p className="dashboard-message">Loading projects...</p>}
 
-            {/* 4.8 Display project fetching errors */}
+            {/* 4.10 Display project fetching errors */}
             {error && <p className="dashboard-error">{error}</p>}
 
-            {/* 4.9 Display the user's projects */}
+            {/* 4.11 Display the user's projects */}
             {!loading && !error && (
                 <section className="dashboard-projects">
 
                     <div className="dashboard-section-header">
                         <h2>My Projects</h2>
+                        <Link to="/projects" className="project-link">
+                            View All Projects
+                        </Link>
                     </div>
 
                     {projects.length === 0 ? (
@@ -227,10 +235,9 @@ function Dashboard() {
                         </div>
                     ) : (
                         <div className="project-grid">
-                            {projects.map((project) => (
+                            {recentProjects.map((project) => (
                                 <div className="project-card" key={project._id}>
-                                    <h3>{project.name}</h3>
-                                    <p>{project.description}</p>
+                                    <h3>{project.name}</h3>                                 
 
                                     <Link
                                         to={`/projects/${project._id}`}

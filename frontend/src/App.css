@@ -163,6 +163,14 @@
   color: #7956b8;
 }
 
+/* Highlight the currently active navigation link */
+.navbar-links a.active {
+  color: #7956b8;
+  background-color: #f0ebfa;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
 .navbar-user {
   display: flex;
   align-items: center;
@@ -231,11 +239,24 @@
 
 /* Project cards */
 .project-card {
+  display: flex;
+  flex-direction: column;
   padding: 24px;
   background-color: #ffffff;
   border: 1px solid #e8e3f0;
   border-radius: 10px;
   box-shadow: 0 4px 15px rgba(41, 36, 58, 0.05);
+}
+
+/* Align View Project links at the bottom of Dashboard cards */
+.dashboard-page .project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-page .project-card .project-link {
+  align-self: flex-start;
+  margin-top: auto;
 }
 
 .project-card h3 {
@@ -260,6 +281,12 @@
   border-radius: 6px;
   font-size: 14px;
   font-weight: 600;
+}
+
+/* Keep View Project buttons at the bottom of project cards */
+.project-card .project-link {
+  margin-top: auto;
+  align-self: flex-start;
 }
 
 .project-link:hover {
@@ -556,161 +583,222 @@
 
 /* 1. Session-expired overlay */
 .session-expired-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: #f7f5fc;
-    backdrop-filter: blur(5px);
-    -webkit-backdrop-filter: blur(5px);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 1000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #f7f5fc;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
 }
 
 /* 2. Session-expired message box */
 .session-expired-modal {
-    background-color: white;
-    padding: 35px;
-    border-radius: 10px;
-    width: 90%;
-    max-width: 450px;
-    text-align: center;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  background-color: white;
+  padding: 35px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 450px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
 }
 
 /* 3. Message heading */
 .session-expired-modal h2 {
-    margin-bottom: 15px;
-    color: #333;
+  margin-bottom: 15px;
+  color: #333;
 }
 
 /* 4. Message paragraph */
 .session-expired-modal p {
-    margin-bottom: 25px;
-    line-height: 1.6;
-    color: #555;
+  margin-bottom: 25px;
+  line-height: 1.6;
+  color: #555;
 }
 
 /* 5. Login-again button */
 .session-expired-modal button {
-    padding: 12px 24px;
-    background-color: #2563eb;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-size: 16px;
+  padding: 12px 24px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
 }
 
 /* 6. Login-again button hover effect */
 .session-expired-modal button:hover {
-    background-color: #1d4ed8;
+  background-color: #1d4ed8;
 }
 
 /* 4.6.3 Sample data section */
 .demo-data-section {
-    margin: 25px 0;
-    padding: 24px;
-    background-color: #ffffff;
-    border: 1px solid #e8e3f0;
-    border-radius: 12px;
-    text-align: center;
+  margin: 25px 0;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #e8e3f0;
+  border-radius: 12px;
+  text-align: center;
 }
 
 .demo-data-section h2 {
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 .demo-data-section p {
-    margin-bottom: 15px;
-    color: #666;
+  margin-bottom: 15px;
+  color: #666;
 }
 
 .demo-data-button {
-    padding: 11px 22px;
-    background-color: #6c4ab6;
-    color: #ffffff;
-    border: none;
-    border-radius: 7px;
-    cursor: pointer;
-    font-size: 15px;
-    font-weight: 600;
+  padding: 11px 22px;
+  background-color: #6c4ab6;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
 }
 
 .demo-data-button:hover {
-    background-color: #563895;
+  background-color: #563895;
 }
 
 .demo-data-button:disabled {
-    background-color: #aaa;
-    cursor: not-allowed;
+  background-color: #aaa;
+  cursor: not-allowed;
 }
 
 /* Task search and status filters */
 .task-filters {
-    display: flex;
-    gap: 12px;
-    margin: 20px 0;
-    flex-wrap: wrap;
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+  flex-wrap: wrap;
 }
 
 .task-filters input,
 .task-filters select {
-    padding: 10px 12px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 14px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
 }
 
 .task-filters input {
-    flex: 1;
-    min-width: 200px;
+  flex: 1;
+  min-width: 200px;
 }
 
 .task-filters select {
-    min-width: 160px;
+  min-width: 160px;
 }
 
 /* Create project button */
 .create-project-button {
-    padding: 10px 18px;
-    margin: 15px 0 20px;
-    background-color: #6c5ce7;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-    font-size: 15px;
-    font-weight: 600;
+  padding: 10px 18px;
+  margin: 15px 0 20px;
+  background-color: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
 }
 
 .create-project-button:hover {
-    background-color: #5845c7;
+  background-color: #5845c7;
 }
 
 /* Project creation form */
 .project-create-form {
-    max-width: 550px;
-    margin-bottom: 25px;
-    padding: 20px;
-    background-color: #f7f5fc;
-    border-radius: 8px;
+  max-width: 550px;
+  margin-bottom: 25px;
+  padding: 20px;
+  background-color: #f7f5fc;
+  border-radius: 8px;
 }
 
+/* Highlight the project form while editing */
+.project-create-form.editing-mode {
+  border: 2px solid #7956b8;
+  background-color: #f7f3ff;
+}
+
+
 .project-create-form button {
-    padding: 10px 18px;
-    border: none;
-    border-radius: 6px;
-    background-color: #6c5ce7;
-    color: white;
-    cursor: pointer;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: #6c5ce7;
+  color: white;
+  cursor: pointer;
 }
 
 .project-create-form button:disabled {
-    opacity: 0.6;
-    cursor: not-allowed;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Align project action buttons consistently */
+.project-card-actions {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.project-card-actions > * {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 9px 8px;
+  font-size: 13px;
+}
+
+/* Prevent the View Project link from adding extra top spacing inside the button group */
+.project-card-actions .project-link {
+  margin-top: 0;
+}
+
+/* Style the Edit Project button */
+.edit-project-button {
+  background-color: #7956b8;
+  color: #ffffff;
+  border: 1px solid #7956b8;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.edit-project-button:hover {
+  background-color: #6d4aff;
+}
+
+
+/* Style the Delete Project button */
+.delete-project-button {
+  padding: 9px 16px;
+  background-color: #ffffff;
+  color: #dc3545;
+  border: 1px solid #dc3545;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.delete-project-button:hover {
+  background-color: #fff0f0;
 }
 

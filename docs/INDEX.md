@@ -1,43 +1,41 @@
 # TaskAura – Documentation Index
 
-This page provides a central location for the documentation, design resources, testing evidence, and source code for TaskAura.
+This page provides quick access to the project documentation, design resources, testing evidence, and application source code.
 
 ## 1. Project Documentation
 
 | Document | Description |
 |---|---|
-| [README](../README.md) | Project overview, features, technology stack, and live application links. |
-| [Project Requirements](PROJECT_REQUIREMENTS.md) | Project purpose, scope, and functional requirements. |
-| [Project Tracker](PROJECT_TRACKER.md) | Development tasks, milestones, and progress updates. |
-| [Reflection](../REFLECTION.md) | Development experience, challenges, solutions, and learning outcomes. |
-| [Testing Checklist](design/TESTING_CHECKLIST.md) | Checklist for API and frontend testing, including screenshot evidence. |
-| [Sample Dataset](SAMPLE_DATASET.md) | Example projects and tasks for demonstrating and testing TaskAura. |
+| [Project README](../README.md) | Project overview, features, technology stack, API details, and deployment information. |
+| [Project Requirements](REQUIREMENTS.md) | Functional and non-functional project requirements. |
+| [Project Tracker](PROJECT_TRACKER.md) | Development tasks, milestones, and progress. |
+| [Project Reflection](../REFLECTION.md) | Challenges, key learnings, and future enhancements. |
+| [Sample Dataset](SAMPLE_DATASET.md) | Sample data used for demonstrating TaskAura. |
 
 ## 2. Design Resources
 
-| Resource | Description | Status |
-|---|---|---|
-| Low-Fidelity Wireframes | Initial page layouts and navigation planning. | Completed |
-| Mid-Fidelity Wireframes | Refined layouts and component placement. | Pending |
-| High-Fidelity Wireframes | Detailed visual design concepts. | Pending |
-| Database Schema and ER Diagram | User, Project, and Task data models and their relationships. | Completed |
+The `design/` folder contains the project's design and planning documents.
+
+- Low-fidelity wireframes
+- Mid-fidelity wireframes
+- High-fidelity wireframes
+- Database schema and ER diagram
 
 ## 3. Testing Evidence
 
-Testing screenshots are organized in the project's `screenshots/` folder.
-
-- **Backend Testing:** Postman screenshots documenting API requests, responses, and access-control testing.
-- **Frontend Testing:** Screenshots documenting registration, login, dashboard, project management, and task management.
-
-See the [Testing Checklist](design/TESTING_CHECKLIST.md) for the testing scenarios and screenshot references.
+| Resource | Description |
+|---|---|
+| [Testing Checklist](design/TESTING_CHECKLIST.md) | Backend API and frontend testing checklist. |
+| [Screenshots](../screenshots/) | Screenshots documenting API tests, application functionality, and deployment. |
 
 ## 4. Application Source Code
 
 | Folder | Description |
 |---|---|
-| [Backend](../backend/) | Express.js API, authentication, database models, controllers, and routes. |
-| [Frontend](../frontend/) | React application, pages, components, routing, and API integration. |
+| [Backend](../backend/) | Node.js, Express, MongoDB, and API implementation. |
+| [Frontend](../frontend/) | React application and user interface. |
 
----
+## 5. Deployment
 
-*This index serves as a navigation guide to the TaskAura project resources.*
+- [Live Frontend](https://taskaura-frontend.onrender.com)
+- [Backend API](https://taskaura-mern.onrender.com)

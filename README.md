@@ -29,6 +29,8 @@ Explore the **[TaskAura Documentation Index](docs/INDEX.md)** for an organized c
 
 The index provides direct links to the supporting project documentation without repeating its contents here.
 
+For testing details, see the [TaskAura Testing Checklist](docs/design/TESTING_CHECKLIST.md).
+
 ## 4. Project Status
 
 TaskAura's core development and deployment phases have been completed.

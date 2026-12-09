@@ -609,3 +609,108 @@
 .session-expired-modal button:hover {
     background-color: #1d4ed8;
 }
+
+/* 4.6.3 Sample data section */
+.demo-data-section {
+    margin: 25px 0;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #e8e3f0;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.demo-data-section h2 {
+    margin-bottom: 10px;
+}
+
+.demo-data-section p {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.demo-data-button {
+    padding: 11px 22px;
+    background-color: #6c4ab6;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.demo-data-button:hover {
+    background-color: #563895;
+}
+
+.demo-data-button:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+/* Task search and status filters */
+.task-filters {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.task-filters input,
+.task-filters select {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.task-filters input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.task-filters select {
+    min-width: 160px;
+}
+
+/* Create project button */
+.create-project-button {
+    padding: 10px 18px;
+    margin: 15px 0 20px;
+    background-color: #6c5ce7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.create-project-button:hover {
+    background-color: #5845c7;
+}
+
+/* Project creation form */
+.project-create-form {
+    max-width: 550px;
+    margin-bottom: 25px;
+    padding: 20px;
+    background-color: #f7f5fc;
+    border-radius: 8px;
+}
+
+.project-create-form button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #6c5ce7;
+    color: white;
+    cursor: pointer;
+}
+
+.project-create-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+

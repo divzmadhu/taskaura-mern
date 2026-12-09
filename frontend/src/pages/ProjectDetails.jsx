@@ -41,6 +41,12 @@ function ProjectDetails() {
     // 4.4 Store any task-fetching error
     const [error, setError] = useState('')
 
+    // 4.4.1 Store the task search text
+    const [searchTerm, setSearchTerm] = useState('')
+
+    // 4.4.2 Store the selected task status filter
+    const [statusFilter, setStatusFilter] = useState('All')
+
     // 4.5 Fetch tasks belonging to the selected project
     const fetchTasks = async () => {
         try {
@@ -198,6 +204,18 @@ function ProjectDetails() {
         fetchTasks()
     }, [projectId])
 
+    // 4.6.1 Filter tasks by search text and selected status
+    const filteredTasks = tasks.filter((task) => {
+        const matchesSearch = task.title
+            .toLowerCase()
+            .includes(searchTerm.toLowerCase())
+
+        const matchesStatus =
+            statusFilter === 'All' || task.status === statusFilter
+
+        return matchesSearch && matchesStatus
+    })
+
     return (
         <div className="project-details-page">
             <h1 className="project-details-heading">Project Details</h1>
@@ -293,22 +311,44 @@ function ProjectDetails() {
             {!loading && !error && (
                 <div className="project-tasks-section">
                     <h2 className="project-tasks-heading">Project Tasks</h2>
+                    {/* 4.9.1 Search tasks by title */}
+                    <div className="task-filters">
+                        <input
+                            type="text"
+                            placeholder="Search tasks..."
+                            value={searchTerm}
+                            onChange={(event) => setSearchTerm(event.target.value)}
+                        />
+
+                        {/* 4.9.2 Filter tasks by status */}
+                        <select
+                            value={statusFilter}
+                            onChange={(event) => setStatusFilter(event.target.value)}
+                        >
+                            <option value="All">All Statuses</option>
+                            <option value="To Do">To Do</option>
+                            <option value="In Progress">In Progress</option>
+                            <option value="Done">Done</option>
+                        </select>
+                    </div>
 
                     {tasks.length === 0 ? (
                         <p>No tasks found for this project.</p>
+                    ) : filteredTasks.length === 0 ? (
+                        <p>No tasks match your search or selected status.</p>
                     ) : (
-                        tasks.map((task) => (
+                        filteredTasks.map((task) => (
                             <div className="task-card" key={task._id}>
                                 <h3>{task.title}</h3>
                                 <p>{task.description}</p>
                                 <p>Status: {task.status}</p>
 
-                                {/* 4.9.1 Edit an existing task */}
+                                {/* 4.9.3 Edit an existing task */}
                                 <button onClick={() => handleEdit(task)}>
                                     Edit
                                 </button>
 
-                                {/* 4.9.2 Delete an existing task */}
+                                {/* 4.9.4 Delete an existing task */}
                                 <button
                                     type="button"
                                     onClick={() => handleDelete(task._id)}

@@ -11,6 +11,7 @@ This page provides a central location for the documentation, design resources, t
 | [Project Tracker](PROJECT_TRACKER.md) | Development tasks, milestones, and progress updates. |
 | [Reflection](../REFLECTION.md) | Development experience, challenges, solutions, and learning outcomes. |
 | [Testing Checklist](design/TESTING_CHECKLIST.md) | Checklist for API and frontend testing, including screenshot evidence. |
+| [Sample Dataset](SAMPLE_DATASET.md) | Example projects and tasks for demonstrating and testing TaskAura. |
 
 ## 2. Design Resources
 

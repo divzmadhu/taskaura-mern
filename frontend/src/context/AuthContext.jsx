@@ -32,7 +32,11 @@ export const AuthProvider = ({ children }) => {
             localStorage.removeItem('token')
             localStorage.removeItem('user')
 
-            // 4.4.2 Activate the session-expired message
+            // 4.4.2 Update authentication state
+            setToken(null)
+            setUser(null)
+
+            // 4.4.3 Activate the session-expired message
             setSessionExpired(true)
         })
 

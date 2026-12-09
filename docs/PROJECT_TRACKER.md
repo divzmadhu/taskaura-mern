@@ -52,7 +52,9 @@
 | T033 | Frontend Development | Implement responsive styling and UI refinements | Medium | TO DO |
 | T034 | Integration | Connect and verify frontend functionality with backend APIs | High | TO DO |
 | T035 | Deployment | Deploy TaskAura and verify production functionality | High | TO DO |
-| T036 | Backend Development | Implement project-scoped duplicate-title validation for task creation and updates | Medium | TESTING |
+| T036 | Backend Development | Implement project-scoped duplicate-title validation for task creation and updates | Medium | COMPLETED |
+| T037 | Frontend Development | Implement dashboard search and status filters | Medium | COMPLETED |
+| T038 | Frontend Development | Implement sample demo data functionality | Medium | COMPLETED |
 
 
 Additional tasks will be added when new work is identified.
@@ -65,10 +67,10 @@ Additional tasks will be added when new work is identified.
 | M02 | Planning and Wireframes | IN PROGRESS |
 | M03 | Database Design | COMPLETED |
 | M04 | Backend Development | COMPLETED |
-| M05 | Frontend Development | IN PROGRESS |
+| M05 | Frontend Development | COMPLETED |
 | M06 | Integration | NOT STARTED |
-| M07 | Testing | NOT STARTED |
-| M08 | Deployment | NOT STARTED |
+| M07 | Testing | COMPLETED |
+| M08 | Deployment | COMPLETED |
 | M09 | Final Submission | NOT STARTED |
 
 ## 4. Active Issues
@@ -113,6 +115,8 @@ Additional tasks will be added when new work is identified.
 | 2026-12-07 | T030 | Connected the Dashboard to the protected GET /api/projects endpoint and displayed the logged-in user's projects; implemented loading, error, and empty-state handling and verified Student A's project appears in the browser |
 | 2026-12-07 | T031 | Implemented Project Details task fetching and display, including loading, error, and empty states; verified project navigation and the empty state in the browser |
 | 2026-12-07 | T031 | Implemented and tested frontend task creation, display, editing, and deletion for individual projects |
+| 2026-12-09 | M07 | Completed application testing and verification |
+
 
 
 ## 6. Major Milestone Activity Log

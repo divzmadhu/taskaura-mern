@@ -120,3 +120,33 @@ I gained practical experience implementing CRUD operations, establishing relatio
 I also learned that validation should not rely entirely on the frontend. Backend validation is important for maintaining data consistency, even when requests are submitted through tools such as Postman.
 
 Another important learning was the value of providing clear feedback to users after successful or unsuccessful operations.
+
+## 5. Frontend Completion
+
+After completing the main backend functionality, I focused on building the remaining frontend features and connecting them to the backend APIs.
+
+### 5.1 Dashboard and Project Interface
+
+I developed the Dashboard to display the projects belonging to the logged-in user.
+
+- Connected the Dashboard to the projects API.
+- Implemented functionality to create, view, edit, and delete projects.
+- Added navigation from the Dashboard to individual project details.
+- Used the authentication context to maintain the logged-in user's state.
+
+### 5.2 Task Interface
+
+I completed the task management interface within the Project Details page.
+
+- Displayed tasks associated with the selected project.
+- Added functionality to create, edit, and delete tasks.
+- Included task status options to help users track progress.
+- Connected frontend actions to the corresponding backend endpoints.
+
+### 5.3 Authentication and Navigation
+
+I completed the authentication flow and protected application pages.
+
+- Implemented registration and login pages.
+- Stored the authentication token in local storage.
+- Configured Axios to attach the JWT to protected API

@@ -22,7 +22,7 @@ TaskAura is a full-stack project and task management application that helps user
 ### 2.3 Task Management
 - Users can create tasks within their projects.
 - Users can view tasks belonging to their projects.
-- Users can update their own project tasks.
+- Users can update their project tasks.
 - Users can delete tasks belonging to their projects.
 - Each task includes a title, description, and status.
 - Task statuses are:
@@ -33,16 +33,27 @@ TaskAura is a full-stack project and task management application that helps user
 
 ### 2.4 Frontend
 - Users can interact with TaskAura through a React interface.
-- The interface will support registration and login.
-- Authenticated users will be able to manage projects and tasks.
-- The interface will display task status and project information.
+- The interface supports registration and login.
+- Authenticated users can manage projects and tasks.
+- The interface displays task status and project information.
+
+### 2.5 Dashboard and Task Filtering
+- Users can view their projects and tasks from the dashboard.
+- Users can search for tasks using the available search functionality.
+- Users can filter tasks by status.
+- The dashboard displays relevant project and task information.
+
+### 2.6 Demo Data
+- Users can load sample project and task data to explore the application.
+- Loading sample data should not overwrite or delete existing user data.
+- Repeated sample-data requests should avoid creating duplicate sample records.
 
 ## 3. Non-Functional Requirements
 
 - **Security:** Protect user accounts and restrict access to private project data.
 - **Usability:** Provide a clear and straightforward interface.
 - **Maintainability:** Organize the application into reusable components and separate backend responsibilities.
-- **Data integrity:** Store project and task information with appropriate relationships.
+- **Data Integrity:** Store project and task information with appropriate relationships.
 
 ## 4. Technology Stack
 
@@ -51,10 +62,11 @@ TaskAura is a full-stack project and task management application that helps user
 - Database: MongoDB and Mongoose
 - Authentication: JSON Web Tokens (JWT) and bcrypt
 - Testing: Postman
-- Version control: Git and GitHub
+- Version Control: Git and GitHub
+- Deployment: Render
 
 ## 5. Initial Project Scope
 
-I plan to develop the initial version of TaskAura with a focus on user authentication, project management, task management, and frontend integration.
+The initial project scope focused on user authentication, project management, task management, and frontend integration.
 
-After completing the core application, I plan to explore and implement additional features and enhancements to improve TaskAura's functionality and user experience.
+After completing the core application, additional features and enhancements were introduced to improve TaskAura's functionality and user experience. These include dashboard search and filtering, sample demo data, and deployment of the application.
